@@ -1,0 +1,16 @@
+# torch / torchvision are expected to be pre-installed in the conda env (CUDA build).
+open_clip_torch>=2.24.0
+timm>=0.9.0
+transformers
+sentencepiece
+huggingface_hub
+ftfy
+regex
+numpy
+scipy
+scikit-learn
+pandas
+tabulate
+matplotlib
+pillow
+pyyaml

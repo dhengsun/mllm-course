@@ -1,0 +1,42 @@
+data_root: data
+k_select: 50
+batch_size: 32
+
+models:
+  clip_b32:
+    arch: ViT-B-32-quickgelu
+    pretrained: openai
+  clip_l14_336:
+    arch: ViT-L-14-336-quickgelu
+    pretrained: openai
+  siglip_so400m_384:
+    arch: ViT-SO400M-14-SigLIP-384
+    pretrained: webli
+  eva02_l14_336:
+    arch: EVA02-L-14-336
+    pretrained: merged2b_s6b_b61k
+  dfn5b_h14_378:
+    arch: ViT-H-14-378-quickgelu
+    pretrained: dfn5b
+
+prompt_modes:
+  - raw_single
+  - first_single
+  - syn_single
+  - syn_t80
+  - clean_t80
+
+experiments:
+  # 文本写法对比（固定 CLIP ViT-B/32）
+  b32_raw:         {model: clip_b32,          prompt: raw_single}
+  b32_first:       {model: clip_b32,          prompt: first_single}
+  b32_syn:         {model: clip_b32,          prompt: syn_single}
+  b32_syn_t80:     {model: clip_b32,          prompt: syn_t80}
+  b32_clean_t80:   {model: clip_b32,          prompt: clean_t80}
+  # 5 个单模型横向对比（统一使用 clean_t80）
+  l14_clean_t80:   {model: clip_l14_336,      prompt: clean_t80}
+  siglip_clean_t80: {model: siglip_so400m_384, prompt: clean_t80}
+  eva02_clean_t80: {model: eva02_l14_336,     prompt: clean_t80}
+  dfn5b_clean_t80: {model: dfn5b_h14_378,     prompt: clean_t80}
+
+final_exp: siglip_clean_t80

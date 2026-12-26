@@ -1,0 +1,10 @@
+exp_id,model,prompt,tp,precision,recall,auroc,ap,corr_acc,label_acc_after
+b32_raw,clip_b32,raw_single,50,1.0,1.0,1.0,1.0,0.98,0.9977324263038548
+b32_first,clip_b32,first_single,50,1.0,1.0,1.0,1.0,0.94,0.9931972789115646
+b32_syn,clip_b32,syn_single,50,1.0,1.0,1.0,1.0,0.94,0.9931972789115646
+b32_syn_t80,clip_b32,syn_t80,50,1.0,1.0,1.0,1.0,0.92,0.9909297052154195
+b32_clean_t80,clip_b32,clean_t80,50,1.0,1.0,1.0,1.0,0.96,0.9954648526077098
+l14_clean_t80,clip_l14_336,clean_t80,50,1.0,1.0,1.0,1.0,0.98,0.9977324263038548
+siglip_clean_t80,siglip_so400m_384,clean_t80,50,1.0,1.0,1.0,1.0,1.0,1.0
+eva02_clean_t80,eva02_l14_336,clean_t80,50,1.0,1.0,1.0,1.0,0.98,0.9977324263038548
+dfn5b_clean_t80,dfn5b_h14_378,clean_t80,50,1.0,1.0,1.0,1.0,0.98,0.9977324263038548

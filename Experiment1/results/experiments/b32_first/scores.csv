@@ -1,0 +1,442 @@
+filename,given_label,suspicion_score,rank,flagged,predicted_true_label,argmax_label,given_sim,pred_sim
+n07754684_33567.JPEG,"European fire salamander, Salamandra salamandra",0.2158364,1,True,"jackfruit, jak, jack","jackfruit, jak, jack",0.08490706,0.30074346
+n02106030_7554.JPEG,stingray,0.20780712,2,True,collie,collie,0.08579584,0.29360297
+n01753488_7741.JPEG,"Ibizan hound, Ibizan Podenco",0.20656537,3,True,"horned viper, cerastes, sand viper, horned asp, Cerastes cornutus","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",0.15221615,0.35878152
+n01773157_1520.JPEG,"container ship, containership, container vessel",0.20627011,4,True,"black and gold garden spider, Argiope aurantia","black and gold garden spider, Argiope aurantia",0.14570694,0.35197705
+n03444034_5021.JPEG,stingray,0.20421515,5,True,go-kart,go-kart,0.07710935,0.2813245
+n07754684_18594.JPEG,"container ship, containership, container vessel",0.20401447,6,True,"jackfruit, jak, jack","jackfruit, jak, jack",0.13929327,0.34330773
+n03444034_8415.JPEG,"Ibizan hound, Ibizan Podenco",0.20230228,7,True,go-kart,go-kart,0.121206395,0.32350868
+n03763968_12741.JPEG,"black and gold garden spider, Argiope aurantia",0.19658199,8,True,military uniform,military uniform,0.09806177,0.29464376
+n02490219_6536.JPEG,"ground beetle, carabid beetle",0.1959485,9,True,marmoset,marmoset,0.13789336,0.33384186
+n03218198_598.JPEG,"container ship, containership, container vessel",0.19417314,10,True,"dogsled, dog sled, dog sleigh","dogsled, dog sled, dog sleigh",0.135691,0.32986414
+n01796340_20055.JPEG,"container ship, containership, container vessel",0.19001128,11,True,ptarmigan,ptarmigan,0.135145,0.32515627
+n01818515_8964.JPEG,"harvestman, daddy longlegs, Phalangium opilio",0.18850994,12,True,macaw,macaw,0.13109541,0.31960535
+n02951358_11450.JPEG,marmoset,0.18749847,13,True,canoe,canoe,0.10489173,0.2923902
+n03854065_64701.JPEG,wok,0.18655954,14,True,"organ, pipe organ","organ, pipe organ",0.14459701,0.33115655
+n02112137_18078.JPEG,"black and gold garden spider, Argiope aurantia",0.18436752,15,True,"chow, chow chow","chow, chow chow",0.15401037,0.3383779
+n02105641_12123.JPEG,"European fire salamander, Salamandra salamandra",0.1843178,16,True,"Old English sheepdog, bobtail","Old English sheepdog, bobtail",0.07845673,0.26277453
+n07584110_7415.JPEG,"container ship, containership, container vessel",0.18280959,17,True,consomme,consomme,0.14055476,0.32336435
+n03633091_5578.JPEG,"Angora, Angora rabbit",0.18267822,18,True,ladle,ladle,0.14981067,0.3324889
+n03325584_10680.JPEG,ptarmigan,0.18259817,19,True,"feather boa, boa","feather boa, boa",0.12171391,0.30431208
+n02111277_6971.JPEG,"organ, pipe organ",0.18094802,20,True,"Newfoundland, Newfoundland dog","Newfoundland, Newfoundland dog",0.169898,0.35084602
+n01843383_6585.JPEG,ptarmigan,0.18050064,21,True,toucan,toucan,0.14875685,0.3292575
+n01498041_7801.JPEG,"Ibizan hound, Ibizan Podenco",0.17910784,22,True,stingray,stingray,0.12774685,0.3068547
+n07880968_6174.JPEG,"black and gold garden spider, Argiope aurantia",0.1788168,23,True,burrito,burrito,0.10780721,0.286624
+n04141076_42764.JPEG,ptarmigan,0.17815459,24,True,"sax, saxophone","sax, saxophone",0.106524296,0.28467888
+n03208938_5977.JPEG,castle,0.17610341,25,True,"disk brake, disc brake","disk brake, disc brake",0.14460453,0.32070795
+n04505470_1694.JPEG,"black and gold garden spider, Argiope aurantia",0.17483015,26,True,typewriter keyboard,typewriter keyboard,0.14694817,0.32177833
+n03095699_26813.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore",0.1747242,27,True,"container ship, containership, container vessel","container ship, containership, container vessel",0.12740166,0.30212587
+n07753275_1559.JPEG,swing,0.17329894,28,True,"pineapple, ananas","pineapple, ananas",0.15007563,0.32337457
+n02167151_11226.JPEG,barn,0.17207935,29,True,"ground beetle, carabid beetle","ground beetle, carabid beetle",0.13800076,0.3100801
+n03930630_19004.JPEG,"Old English sheepdog, bobtail",0.17207175,30,True,"pickup, pickup truck","pickup, pickup truck",0.14765209,0.31972384
+n02965783_3501.JPEG,"black widow, Latrodectus mactans",0.16619454,31,True,car mirror,car mirror,0.17108037,0.3372749
+n04371774_5827.JPEG,"English springer, English springer spaniel",0.16502187,32,True,swing,swing,0.09673514,0.26175702
+n04141076_42138.JPEG,Blenheim spaniel,0.16241352,33,True,"sax, saxophone","sax, saxophone",0.13191651,0.29433003
+n07584110_3022.JPEG,"black and gold garden spider, Argiope aurantia",0.16188496,34,True,consomme,consomme,0.137487,0.29937196
+n02328150_15419.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore",0.1595903,35,True,"Angora, Angora rabbit","Angora, Angora rabbit",0.17990866,0.33949897
+n02486261_7715.JPEG,"parachute, chute",0.1519485,36,True,"Madagascar cat, ring-tailed lemur, Lemur catta","Madagascar cat, ring-tailed lemur, Lemur catta",0.13331182,0.28526032
+n04596742_11751.JPEG,"harvestman, daddy longlegs, Phalangium opilio",0.1480283,37,True,wok,wok,0.14971338,0.29774168
+n02397096_923.JPEG,"container ship, containership, container vessel",0.14315939,38,True,warthog,warthog,0.09470127,0.23786066
+n04200800_13215.JPEG,"black and gold garden spider, Argiope aurantia",0.14163509,39,True,"shoe shop, shoe-shop, shoe store","shoe shop, shoe-shop, shoe store",0.1180338,0.2596689
+n03759954_18744.JPEG,"English springer, English springer spaniel",0.14084347,40,True,shoji,shoji,0.083059445,0.22390291
+n01753488_6703.JPEG,"Newfoundland, Newfoundland dog",0.13924058,41,True,"horned viper, cerastes, sand viper, horned asp, Cerastes cornutus","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",0.14334546,0.28258604
+n04548362_37677.JPEG,bolete,0.13913137,42,True,"wallet, billfold, notecase, pocketbook","wallet, billfold, notecase, pocketbook",0.12632486,0.26545623
+n04398044_6461.JPEG,"black widow, Latrodectus mactans",0.13510527,43,True,teapot,teapot,0.1309871,0.26609236
+n04372370_15845.JPEG,"ground beetle, carabid beetle",0.1346299,44,True,"switch, electric switch, electrical switch","switch, electric switch, electrical switch",0.14658415,0.28121406
+n01774384_3946.JPEG,"scale, weighing machine",0.13351831,45,True,"black widow, Latrodectus mactans","black widow, Latrodectus mactans",0.2134808,0.3469991
+n04493381_7677.JPEG,"black and gold garden spider, Argiope aurantia",0.1315274,46,True,"tub, vat","tub, vat",0.1528624,0.2843898
+n02497673_3518.JPEG,Blenheim spaniel,0.12336983,47,True,"Madagascar cat, ring-tailed lemur, Lemur catta","Madagascar cat, ring-tailed lemur, Lemur catta",0.14092763,0.26429746
+n04344873_14045.JPEG,"siamang, Hylobates syndactylus, Symphalangus syndactylus",0.11107342,48,True,"studio couch, day bed","studio couch, day bed",0.1302918,0.24136522
+n04201297_759.JPEG,warthog,0.10398638,49,True,shoji,shoji,0.16049874,0.26448512
+n04201297_5915.JPEG,"amphibian, amphibious vehicle",0.07183984,50,True,kimono,kimono,0.19952112,0.27136096
+n02101556_11444.JPEG,"clumber, clumber spaniel",0.059568644,51,False,Blenheim spaniel,Blenheim spaniel,0.26055163,0.32012028
+n02101556_531.JPEG,"clumber, clumber spaniel",0.05449027,52,False,Blenheim spaniel,Blenheim spaniel,0.25133365,0.30582392
+n02101556_1390.JPEG,"clumber, clumber spaniel",0.05342415,53,False,"English springer, English springer spaniel","English springer, English springer spaniel",0.24792925,0.3013534
+n02704792_13298.JPEG,"amphibian, amphibious vehicle",0.051596582,54,False,canoe,canoe,0.20030403,0.2519006
+n02704792_11626.JPEG,"amphibian, amphibious vehicle",0.045131803,55,False,canoe,canoe,0.2484945,0.2936263
+n02101556_15844.JPEG,"clumber, clumber spaniel",0.043895304,56,False,"English springer, English springer spaniel","English springer, English springer spaniel",0.22982517,0.27372047
+n04344873_13901.JPEG,"studio couch, day bed",0.043565556,57,False,"clumber, clumber spaniel","clumber, clumber spaniel",0.19740447,0.24097003
+n02704792_21502.JPEG,"amphibian, amphibious vehicle",0.03822483,58,False,"clumber, clumber spaniel","clumber, clumber spaniel",0.23723082,0.27545565
+n02704792_20089.JPEG,"amphibian, amphibious vehicle",0.034992963,59,False,"pickup, pickup truck","pickup, pickup truck",0.23486495,0.2698579
+n02101556_5563.JPEG,"clumber, clumber spaniel",0.024770468,60,False,"Old English sheepdog, bobtail","Old English sheepdog, bobtail",0.25195858,0.27672905
+n03832673_21568.JPEG,"notebook, notebook computer",0.024150774,61,False,"clumber, clumber spaniel","clumber, clumber spaniel",0.22751404,0.25166482
+n03832673_11730.JPEG,"notebook, notebook computer",0.022615388,62,False,iPod,iPod,0.22364636,0.24626175
+n04548362_6997.JPEG,"wallet, billfold, notecase, pocketbook",0.020219147,63,False,pillow,pillow,0.24658385,0.266803
+n02486261_3664.JPEG,"patas, hussar monkey, Erythrocebus patas",0.01484324,64,False,marmoset,marmoset,0.23796515,0.2528084
+n04118538_618.JPEG,rugby ball,0.010366231,65,False,"patas, hussar monkey, Erythrocebus patas","patas, hussar monkey, Erythrocebus patas",0.2317043,0.24207053
+n03127925_757.JPEG,crate,0.008183584,66,False,"Madagascar cat, ring-tailed lemur, Lemur catta","Madagascar cat, ring-tailed lemur, Lemur catta",0.24994262,0.2581262
+n02497673_2607.JPEG,"Madagascar cat, ring-tailed lemur, Lemur catta",0.0061366856,67,False,"patas, hussar monkey, Erythrocebus patas","patas, hussar monkey, Erythrocebus patas",0.2726989,0.2788356
+n03376595_497.JPEG,folding chair,0.0041046143,68,False,"clumber, clumber spaniel","clumber, clumber spaniel",0.2366812,0.2407858
+n02486261_20666.JPEG,"patas, hussar monkey, Erythrocebus patas",0.003096372,69,False,marmoset,marmoset,0.26008028,0.26317665
+n03832673_14061.JPEG,"notebook, notebook computer",0.0019856542,70,False,tripod,tripod,0.2109621,0.21294776
+n03617480_6458.JPEG,kimono,0.0018667281,71,False,shoji,shoji,0.2947608,0.29662752
+n01770081_420.JPEG,"harvestman, daddy longlegs, Phalangium opilio",0.0012000799,72,False,"black widow, Latrodectus mactans","black widow, Latrodectus mactans",0.28195453,0.2831546
+n03942813_2268.JPEG,ping-pong ball,0.000251472,73,False,"patas, hussar monkey, Erythrocebus patas","patas, hussar monkey, Erythrocebus patas",0.2532716,0.25352308
+n13054560_6633.JPEG,bolete,-0.00021329522,74,False,"disk brake, disc brake",bolete,0.27896148,0.27874818
+n07753275_3305.JPEG,"pineapple, ananas",-0.00035056472,75,False,"jackfruit, jak, jack","pineapple, ananas",0.28273204,0.28238147
+n02486261_2607.JPEG,"patas, hussar monkey, Erythrocebus patas",-0.00047951937,76,False,"Madagascar cat, ring-tailed lemur, Lemur catta","patas, hussar monkey, Erythrocebus patas",0.27997214,0.27949262
+n02497673_9657.JPEG,"Madagascar cat, ring-tailed lemur, Lemur catta",-0.00084906816,77,False,swing,"Madagascar cat, ring-tailed lemur, Lemur catta",0.2571581,0.25630903
+n02091244_2271.JPEG,"Ibizan hound, Ibizan Podenco",-0.00089129806,78,False,Chihuahua,"Ibizan hound, Ibizan Podenco",0.27231047,0.27141917
+n03832673_11856.JPEG,"notebook, notebook computer",-0.0016976446,79,False,shoji,"notebook, notebook computer",0.24696861,0.24527097
+n02086646_6490.JPEG,Blenheim spaniel,-0.0030769706,80,False,"English springer, English springer spaniel",Blenheim spaniel,0.28282553,0.27974856
+n02106030_9372.JPEG,collie,-0.0035317242,81,False,"English springer, English springer spaniel",collie,0.31599575,0.31246403
+n04505470_8603.JPEG,typewriter keyboard,-0.004419923,82,False,consomme,typewriter keyboard,0.2575491,0.25312918
+n03325584_2038.JPEG,"feather boa, boa",-0.0047656894,83,False,collie,"feather boa, boa",0.27665323,0.27188754
+n04372370_41096.JPEG,"switch, electric switch, electrical switch",-0.005008608,84,False,"organ, pipe organ","switch, electric switch, electrical switch",0.27273265,0.26772404
+n07753275_63030.JPEG,"pineapple, ananas",-0.005501449,85,False,"jackfruit, jak, jack","pineapple, ananas",0.3160916,0.31059015
+n01734418_12191.JPEG,"king snake, kingsnake",-0.0056107044,86,False,"horned viper, cerastes, sand viper, horned asp, Cerastes cornutus","king snake, kingsnake",0.2946249,0.2890142
+n02105641_11611.JPEG,"Old English sheepdog, bobtail",-0.0069034696,87,False,"Newfoundland, Newfoundland dog","Old English sheepdog, bobtail",0.31492442,0.30802095
+n09246464_76807.JPEG,"cliff, drop, drop-off",-0.0069362223,88,False,daisy,"cliff, drop, drop-off",0.27015394,0.26321772
+n03763968_629.JPEG,military uniform,-0.006995678,89,False,"clumber, clumber spaniel",military uniform,0.24405903,0.23706335
+n04596742_5488.JPEG,wok,-0.00734058,90,False,ladle,wok,0.32430598,0.3169654
+n04493381_19969.JPEG,"tub, vat",-0.008117288,91,False,bath towel,"tub, vat",0.2518168,0.24369952
+n03832673_7644.JPEG,"notebook, notebook computer",-0.008569136,92,False,"wallet, billfold, notecase, pocketbook","notebook, notebook computer",0.24895549,0.24038635
+n03942813_34.JPEG,ping-pong ball,-0.009028465,93,False,shoji,ping-pong ball,0.26263794,0.25360948
+n02111277_1439.JPEG,"Newfoundland, Newfoundland dog",-0.009695947,94,False,Blenheim spaniel,"Newfoundland, Newfoundland dog",0.2419666,0.23227066
+n03942813_9530.JPEG,ping-pong ball,-0.010344952,95,False,volleyball,ping-pong ball,0.26102293,0.25067797
+n02483708_2221.JPEG,"siamang, Hylobates syndactylus, Symphalangus syndactylus",-0.010762572,96,False,marmoset,"siamang, Hylobates syndactylus, Symphalangus syndactylus",0.3120923,0.30132973
+n03584254_7351.JPEG,iPod,-0.0110963285,97,False,shoji,iPod,0.27594784,0.2648515
+n02408429_3378.JPEG,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",-0.011513054,98,False,"patas, hussar monkey, Erythrocebus patas","water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",0.28304154,0.27152848
+n01945685_24520.JPEG,slug,-0.011523783,99,False,"patas, hussar monkey, Erythrocebus patas",slug,0.27364767,0.26212388
+n02085620_16169.JPEG,Chihuahua,-0.011616737,100,False,"patas, hussar monkey, Erythrocebus patas",Chihuahua,0.30935755,0.29774082
+n01945685_8511.JPEG,slug,-0.012432009,101,False,wok,slug,0.2709959,0.25856388
+n03314780_5949.JPEG,face powder,-0.012488812,102,False,shoji,face powder,0.29048648,0.27799767
+n01955084_11585.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore",-0.012510687,103,False,"amphibian, amphibious vehicle","chiton, coat-of-mail shell, sea cradle, polyplacophore",0.26636925,0.25385857
+n03188531_22473.JPEG,"diaper, nappy, napkin",-0.01287511,104,False,bath towel,"diaper, nappy, napkin",0.29408255,0.28120744
+n03216828_34881.JPEG,"dock, dockage, docking facility",-0.013319284,105,False,"container ship, containership, container vessel","dock, dockage, docking facility",0.24073465,0.22741537
+n04371774_7861.JPEG,swing,-0.013453275,106,False,folding chair,swing,0.29387337,0.2804201
+n04525305_10210.JPEG,vending machine,-0.014008522,107,False,shoji,vending machine,0.2850917,0.27108318
+n02102040_4272.JPEG,"English springer, English springer spaniel",-0.014074981,108,False,Blenheim spaniel,"English springer, English springer spaniel",0.35523707,0.3411621
+n02397096_2519.JPEG,warthog,-0.014151216,109,False,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",warthog,0.3038102,0.289659
+n03763968_9718.JPEG,military uniform,-0.014375389,110,False,shoji,military uniform,0.26258624,0.24821085
+n02106030_9165.JPEG,collie,-0.015439421,111,False,Blenheim spaniel,collie,0.3121517,0.29671228
+n04493381_22788.JPEG,"tub, vat",-0.015703589,112,False,"shoe shop, shoe-shop, shoe store","tub, vat",0.25219014,0.23648655
+n03314780_18155.JPEG,face powder,-0.015771657,113,False,"clumber, clumber spaniel",face powder,0.28231394,0.2665423
+n02091244_117.JPEG,"Ibizan hound, Ibizan Podenco",-0.015987843,114,False,"English springer, English springer spaniel","Ibizan hound, Ibizan Podenco",0.289155,0.27316716
+n02105641_10644.JPEG,"Old English sheepdog, bobtail",-0.016132742,115,False,"patas, hussar monkey, Erythrocebus patas","Old English sheepdog, bobtail",0.27884012,0.26270738
+n02111277_6119.JPEG,"Newfoundland, Newfoundland dog",-0.016573042,116,False,Blenheim spaniel,"Newfoundland, Newfoundland dog",0.33731285,0.3207398
+n01753488_6630.JPEG,"horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",-0.017463535,117,False,"amphibian, amphibious vehicle","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",0.29949388,0.28203034
+n04548362_69884.JPEG,"wallet, billfold, notecase, pocketbook",-0.017545015,118,False,bath towel,"wallet, billfold, notecase, pocketbook",0.25612533,0.23858032
+n02808304_5821.JPEG,bath towel,-0.018369764,119,False,kimono,bath towel,0.28625083,0.26788107
+n02808304_13275.JPEG,bath towel,-0.0185346,120,False,pillow,bath towel,0.28984118,0.27130657
+n04200800_22507.JPEG,"shoe shop, shoe-shop, shoe store",-0.018669039,121,False,"clumber, clumber spaniel","shoe shop, shoe-shop, shoe store",0.27110472,0.25243568
+n04596742_13600.JPEG,wok,-0.018760681,122,False,head cabbage,wok,0.30659947,0.2878388
+n02951358_15113.JPEG,canoe,-0.019013971,123,False,"dock, dockage, docking facility",canoe,0.28465155,0.26563758
+n03759954_19661.JPEG,"microphone, mike",-0.019390598,124,False,shoji,"microphone, mike",0.2440276,0.224637
+n03617480_17680.JPEG,kimono,-0.019634366,125,False,"hoopskirt, crinoline",kimono,0.28635445,0.2667201
+n02397096_559.JPEG,warthog,-0.019803345,126,False,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",warthog,0.33108878,0.31128544
+n02808304_3533.JPEG,bath towel,-0.020154059,127,False,vestment,bath towel,0.27952537,0.2593713
+n02167151_4390.JPEG,"ground beetle, carabid beetle",-0.020482332,128,False,"harvestman, daddy longlegs, Phalangium opilio","ground beetle, carabid beetle",0.31137496,0.29089263
+n03633091_9084.JPEG,ladle,-0.021225482,129,False,consomme,ladle,0.29402134,0.27279586
+n01770081_15357.JPEG,"harvestman, daddy longlegs, Phalangium opilio",-0.021710694,130,False,"black widow, Latrodectus mactans","harvestman, daddy longlegs, Phalangium opilio",0.33179122,0.31008053
+n01729977_7800.JPEG,"green snake, grass snake",-0.02192983,131,False,"king snake, kingsnake","green snake, grass snake",0.32620898,0.30427915
+n02105641_314.JPEG,"Old English sheepdog, bobtail",-0.02222389,132,False,"Angora, Angora rabbit","Old English sheepdog, bobtail",0.3349014,0.3126775
+n02102040_5712.JPEG,"English springer, English springer spaniel",-0.022567749,133,False,Blenheim spaniel,"English springer, English springer spaniel",0.31598282,0.29341507
+n02999410_53544.JPEG,chain,-0.023813814,134,False,"clumber, clumber spaniel",chain,0.2738817,0.2500679
+n02999410_9961.JPEG,chain,-0.02393946,135,False,swing,chain,0.25939935,0.2354599
+n03376595_4568.JPEG,folding chair,-0.024017781,136,False,crate,folding chair,0.2853532,0.26133543
+n01770081_20383.JPEG,"harvestman, daddy longlegs, Phalangium opilio",-0.02419269,137,False,"black widow, Latrodectus mactans","harvestman, daddy longlegs, Phalangium opilio",0.3155728,0.2913801
+n02112137_15478.JPEG,"chow, chow chow",-0.024960458,138,False,"Newfoundland, Newfoundland dog","chow, chow chow",0.34711105,0.3221506
+n04201297_3560.JPEG,shoji,-0.02556333,139,False,kimono,shoji,0.2887088,0.26314548
+n03188531_9084.JPEG,"diaper, nappy, napkin",-0.025899336,140,False,"patas, hussar monkey, Erythrocebus patas","diaper, nappy, napkin",0.27575392,0.24985458
+n03188531_34081.JPEG,"diaper, nappy, napkin",-0.026319176,141,False,shoji,"diaper, nappy, napkin",0.27959833,0.25327915
+n02708093_3151.JPEG,analog clock,-0.026320696,142,False,"scale, weighing machine",analog clock,0.27556646,0.24924576
+n03325584_25206.JPEG,"feather boa, boa",-0.026821554,143,False,vestment,"feather boa, boa",0.30026078,0.27343923
+n03127925_2525.JPEG,crate,-0.026866198,144,False,"apiary, bee house",crate,0.29870218,0.27183598
+n03938244_12176.JPEG,pillow,-0.027129412,145,False,"studio couch, day bed",pillow,0.29143497,0.26430556
+n02105641_1605.JPEG,"Old English sheepdog, bobtail",-0.027389586,146,False,"patas, hussar monkey, Erythrocebus patas","Old English sheepdog, bobtail",0.29610592,0.26871634
+n03888257_17326.JPEG,"parachute, chute",-0.027647823,147,False,"clumber, clumber spaniel","parachute, chute",0.30961427,0.28196645
+n02328150_3514.JPEG,"Angora, Angora rabbit",-0.02795896,148,False,"clumber, clumber spaniel","Angora, Angora rabbit",0.29202285,0.2640639
+n03938244_25615.JPEG,pillow,-0.028152943,149,False,bath towel,pillow,0.28580862,0.25765568
+n02102040_8139.JPEG,"English springer, English springer spaniel",-0.028164148,150,False,Blenheim spaniel,"English springer, English springer spaniel",0.34396696,0.3158028
+n03759954_23028.JPEG,"microphone, mike",-0.02842787,151,False,"breastplate, aegis, egis","microphone, mike",0.30974674,0.28131887
+n03127925_9755.JPEG,crate,-0.02877158,152,False,"organ, pipe organ",crate,0.28905022,0.26027864
+n01955084_6733.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore",-0.02888015,153,False,"meat loaf, meatloaf","chiton, coat-of-mail shell, sea cradle, polyplacophore",0.31017554,0.2812954
+n04201297_9594.JPEG,shoji,-0.029106677,154,False,kimono,shoji,0.27800995,0.24890327
+n02497673_6224.JPEG,"Madagascar cat, ring-tailed lemur, Lemur catta",-0.0297921,155,False,"patas, hussar monkey, Erythrocebus patas","Madagascar cat, ring-tailed lemur, Lemur catta",0.27034473,0.24055263
+n02965783_3194.JPEG,car mirror,-0.029855222,156,False,"pickup, pickup truck",car mirror,0.26792783,0.2380726
+n02490219_381.JPEG,marmoset,-0.03097424,157,False,"siamang, Hylobates syndactylus, Symphalangus syndactylus",marmoset,0.32211703,0.2911428
+n02980441_7724.JPEG,castle,-0.032126456,158,False,"cliff, drop, drop-off",castle,0.28414857,0.25202212
+n02497673_4417.JPEG,"Madagascar cat, ring-tailed lemur, Lemur catta",-0.032253772,159,False,"patas, hussar monkey, Erythrocebus patas","Madagascar cat, ring-tailed lemur, Lemur catta",0.3004766,0.26822284
+n04505470_7945.JPEG,typewriter keyboard,-0.03249052,160,False,sewing machine,typewriter keyboard,0.30191702,0.2694265
+n04372370_10621.JPEG,"switch, electric switch, electrical switch",-0.03314431,161,False,"microphone, mike","switch, electric switch, electrical switch",0.27605474,0.24291043
+n03930630_19655.JPEG,"pickup, pickup truck",-0.033476263,162,False,"clumber, clumber spaniel","pickup, pickup truck",0.28345367,0.24997741
+n02708093_5977.JPEG,analog clock,-0.03372267,163,False,"scale, weighing machine",analog clock,0.29420763,0.26048496
+n03216828_16893.JPEG,"dock, dockage, docking facility",-0.033768505,164,False,canoe,"dock, dockage, docking facility",0.28507382,0.2513053
+n04118538_9387.JPEG,rugby ball,-0.03406301,165,False,"clumber, clumber spaniel",rugby ball,0.27049363,0.23643062
+n03759954_16847.JPEG,"microphone, mike",-0.034067124,166,False,"clumber, clumber spaniel","microphone, mike",0.2636979,0.22963077
+n02397096_1536.JPEG,warthog,-0.03416568,167,False,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",warthog,0.3509214,0.3167557
+n09246464_10272.JPEG,"cliff, drop, drop-off",-0.03434378,168,False,"clumber, clumber spaniel","cliff, drop, drop-off",0.2687993,0.23445553
+n02086646_4169.JPEG,Blenheim spaniel,-0.034506798,169,False,"English springer, English springer spaniel",Blenheim spaniel,0.34208882,0.30758202
+n04404412_29897.JPEG,"television, television system",-0.034979954,170,False,"ground beetle, carabid beetle","television, television system",0.25320733,0.21822737
+n09246464_21388.JPEG,"cliff, drop, drop-off",-0.03565769,171,False,"apiary, bee house","cliff, drop, drop-off",0.28276482,0.24710713
+n07584110_5985.JPEG,consomme,-0.036029354,172,False,ladle,consomme,0.27981257,0.24378322
+n04344873_701.JPEG,"studio couch, day bed",-0.036642134,173,False,pillow,"studio couch, day bed",0.30798537,0.27134323
+n01774384_6236.JPEG,"black widow, Latrodectus mactans",-0.03677374,174,False,"harvestman, daddy longlegs, Phalangium opilio","black widow, Latrodectus mactans",0.31321216,0.27643842
+n02408429_1735.JPEG,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",-0.037019968,175,False,"patas, hussar monkey, Erythrocebus patas","water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",0.29856557,0.2615456
+n01734418_2946.JPEG,"king snake, kingsnake",-0.037181407,176,False,"horned viper, cerastes, sand viper, horned asp, Cerastes cornutus","king snake, kingsnake",0.31507257,0.27789116
+n03920288_8922.JPEG,Petri dish,-0.037362456,177,False,consomme,Petri dish,0.28982195,0.2524595
+n03938244_372.JPEG,pillow,-0.03749901,178,False,"studio couch, day bed",pillow,0.29996538,0.26246637
+n04179913_11575.JPEG,sewing machine,-0.037580818,179,False,"disk brake, disc brake",sewing machine,0.29271445,0.25513363
+n02111277_371.JPEG,"Newfoundland, Newfoundland dog",-0.037629694,180,False,Blenheim spaniel,"Newfoundland, Newfoundland dog",0.31391546,0.27628577
+n03376595_2107.JPEG,folding chair,-0.03779021,181,False,swing,folding chair,0.31065074,0.27286053
+n03930630_17770.JPEG,"pickup, pickup truck",-0.037839323,182,False,"clumber, clumber spaniel","pickup, pickup truck",0.2850836,0.24724427
+n03888257_5827.JPEG,"parachute, chute",-0.03785211,183,False,"clumber, clumber spaniel","parachute, chute",0.28411603,0.24626392
+n03633091_14821.JPEG,ladle,-0.03803113,184,False,"breastplate, aegis, egis",ladle,0.32508463,0.2870535
+n02106030_1783.JPEG,collie,-0.038040936,185,False,"English springer, English springer spaniel",collie,0.32822436,0.29018342
+n04548362_42215.JPEG,"wallet, billfold, notecase, pocketbook",-0.038173586,186,False,"notebook, notebook computer","wallet, billfold, notecase, pocketbook",0.31326714,0.27509356
+n07880968_9617.JPEG,burrito,-0.038192272,187,False,"patas, hussar monkey, Erythrocebus patas",burrito,0.29732513,0.25913286
+n01734418_7800.JPEG,"king snake, kingsnake",-0.038213342,188,False,"horned viper, cerastes, sand viper, horned asp, Cerastes cornutus","king snake, kingsnake",0.31151384,0.2733005
+n02483708_2739.JPEG,"siamang, Hylobates syndactylus, Symphalangus syndactylus",-0.038341254,189,False,"patas, hussar monkey, Erythrocebus patas","siamang, Hylobates syndactylus, Symphalangus syndactylus",0.30440956,0.2660683
+n04485082_20828.JPEG,tripod,-0.03892012,190,False,"patas, hussar monkey, Erythrocebus patas",tripod,0.28338462,0.2444645
+n02085620_1471.JPEG,Chihuahua,-0.038939297,191,False,"patas, hussar monkey, Erythrocebus patas",Chihuahua,0.28557006,0.24663076
+n03534580_15037.JPEG,"hoopskirt, crinoline",-0.038939416,192,False,teapot,"hoopskirt, crinoline",0.27738255,0.23844314
+n13054560_568.JPEG,bolete,-0.03904167,193,False,"jackfruit, jak, jack",bolete,0.32013157,0.2810899
+n02490219_4848.JPEG,marmoset,-0.039079994,194,False,"Madagascar cat, ring-tailed lemur, Lemur catta",marmoset,0.32144952,0.28236952
+n04493381_5986.JPEG,"tub, vat",-0.039167315,195,False,bath towel,"tub, vat",0.28134477,0.24217746
+n04344873_1285.JPEG,"studio couch, day bed",-0.03925225,196,False,"feather boa, boa","studio couch, day bed",0.27535748,0.23610523
+n02951358_3898.JPEG,canoe,-0.039782077,197,False,"amphibian, amphibious vehicle",canoe,0.259552,0.21976992
+n04596742_2670.JPEG,wok,-0.039837867,198,False,teapot,wok,0.27476516,0.2349273
+n01498041_7784.JPEG,stingray,-0.040233642,199,False,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",stingray,0.31649235,0.2762587
+n04485082_19607.JPEG,tripod,-0.040516645,200,False,"patas, hussar monkey, Erythrocebus patas",tripod,0.32112816,0.28061152
+n01843383_1959.JPEG,toucan,-0.040551454,201,False,macaw,toucan,0.34541392,0.30486247
+n03617480_2325.JPEG,kimono,-0.04057288,202,False,shoji,kimono,0.30721605,0.26664317
+n01629819_2630.JPEG,"European fire salamander, Salamandra salamandra",-0.040587127,203,False,"black and gold garden spider, Argiope aurantia","European fire salamander, Salamandra salamandra",0.30404532,0.2634582
+n04344873_3227.JPEG,"studio couch, day bed",-0.040631473,204,False,"clumber, clumber spaniel","studio couch, day bed",0.30989724,0.26926577
+n01843383_8639.JPEG,toucan,-0.040926337,205,False,macaw,toucan,0.35181546,0.31088912
+n03216828_7601.JPEG,"dock, dockage, docking facility",-0.041187197,206,False,canoe,"dock, dockage, docking facility",0.30565554,0.26446834
+n02091244_2979.JPEG,"Ibizan hound, Ibizan Podenco",-0.04120791,207,False,Chihuahua,"Ibizan hound, Ibizan Podenco",0.33844474,0.29723683
+n07754684_18145.JPEG,"jackfruit, jak, jack",-0.041866243,208,False,"pineapple, ananas","jackfruit, jak, jack",0.3364451,0.29457885
+n02085620_2324.JPEG,Chihuahua,-0.041992337,209,False,"dogsled, dog sled, dog sleigh",Chihuahua,0.2813942,0.23940188
+n04141076_42088.JPEG,"sax, saxophone",-0.042823747,210,False,"clumber, clumber spaniel","sax, saxophone",0.27357846,0.23075472
+n04141076_41342.JPEG,"sax, saxophone",-0.042975724,211,False,folding chair,"sax, saxophone",0.27264273,0.22966701
+n04493381_19545.JPEG,"tub, vat",-0.043016076,212,False,bath towel,"tub, vat",0.2962346,0.25321853
+n03188531_18399.JPEG,"diaper, nappy, napkin",-0.04308392,213,False,"breastplate, aegis, egis","diaper, nappy, napkin",0.2797873,0.23670338
+n09246464_50201.JPEG,"cliff, drop, drop-off",-0.043124303,214,False,"apiary, bee house","cliff, drop, drop-off",0.28747854,0.24435423
+n04023962_723.JPEG,"punching bag, punch bag, punching ball, punchball",-0.0431858,215,False,shoji,"punching bag, punch bag, punching ball, punchball",0.2831289,0.23994309
+n13054560_859.JPEG,bolete,-0.04344064,216,False,"clumber, clumber spaniel",bolete,0.3184087,0.27496806
+n04404412_15929.JPEG,"television, television system",-0.043471992,217,False,iPod,"television, television system",0.27897477,0.23550278
+n03534580_4136.JPEG,"hoopskirt, crinoline",-0.043553025,218,False,"breastplate, aegis, egis","hoopskirt, crinoline",0.30686995,0.26331693
+n04118538_8999.JPEG,rugby ball,-0.043737575,219,False,"clumber, clumber spaniel",rugby ball,0.28701597,0.2432784
+n03938244_21884.JPEG,pillow,-0.043929815,220,False,"studio couch, day bed",pillow,0.3087722,0.2648424
+n01774384_1241.JPEG,"black widow, Latrodectus mactans",-0.04395035,221,False,"black and gold garden spider, Argiope aurantia","black widow, Latrodectus mactans",0.3351253,0.29117495
+n04485082_31116.JPEG,tripod,-0.04446423,222,False,ptarmigan,tripod,0.25699627,0.21253204
+n04201297_9434.JPEG,shoji,-0.044711173,223,False,kimono,shoji,0.27758208,0.2328709
+n07753275_9935.JPEG,"pineapple, ananas",-0.04480657,224,False,"clumber, clumber spaniel","pineapple, ananas",0.2938925,0.24908593
+n02256656_2059.JPEG,"cicada, cicala",-0.045039058,225,False,"ground beetle, carabid beetle","cicada, cicala",0.33794802,0.29290897
+n03763968_4329.JPEG,military uniform,-0.04506743,226,False,"clumber, clumber spaniel",military uniform,0.29683864,0.2517712
+n01773157_7526.JPEG,"black and gold garden spider, Argiope aurantia",-0.045108557,227,False,"black widow, Latrodectus mactans","black and gold garden spider, Argiope aurantia",0.32783526,0.2827267
+n03617480_2897.JPEG,kimono,-0.04512483,228,False,shoji,kimono,0.3359773,0.29085246
+n04398044_17317.JPEG,teapot,-0.045211673,229,False,"clumber, clumber spaniel",teapot,0.3176037,0.27239203
+n07753275_11250.JPEG,"pineapple, ananas",-0.0455485,230,False,"jackfruit, jak, jack","pineapple, ananas",0.3292089,0.2836604
+n02951358_32375.JPEG,canoe,-0.045579895,231,False,shoji,canoe,0.2388628,0.1932829
+n04404412_6448.JPEG,"television, television system",-0.045610994,232,False,"switch, electric switch, electrical switch","television, television system",0.2511747,0.2055637
+n01729977_9235.JPEG,"green snake, grass snake",-0.045899957,233,False,"amphibian, amphibious vehicle","green snake, grass snake",0.33897397,0.293074
+n02727426_6766.JPEG,"apiary, bee house",-0.046016723,234,False,"clumber, clumber spaniel","apiary, bee house",0.2772057,0.23118898
+n01774384_3493.JPEG,"black widow, Latrodectus mactans",-0.046558738,235,False,"clumber, clumber spaniel","black widow, Latrodectus mactans",0.32753098,0.28097224
+n03930630_14592.JPEG,"pickup, pickup truck",-0.046750665,236,False,"clumber, clumber spaniel","pickup, pickup truck",0.26575702,0.21900636
+n03325584_12593.JPEG,"feather boa, boa",-0.04711452,237,False,macaw,"feather boa, boa",0.31717068,0.27005616
+n01773157_9469.JPEG,"black and gold garden spider, Argiope aurantia",-0.047243685,238,False,"black widow, Latrodectus mactans","black and gold garden spider, Argiope aurantia",0.3537053,0.3064616
+n04146614_10525.JPEG,school bus,-0.047278464,239,False,iPod,school bus,0.29284585,0.24556738
+n04179913_11138.JPEG,sewing machine,-0.047320485,240,False,"clumber, clumber spaniel",sewing machine,0.31106275,0.26374227
+n02483708_1432.JPEG,"siamang, Hylobates syndactylus, Symphalangus syndactylus",-0.047425598,241,False,"Madagascar cat, ring-tailed lemur, Lemur catta","siamang, Hylobates syndactylus, Symphalangus syndactylus",0.3332227,0.2857971
+n02091244_12535.JPEG,"Ibizan hound, Ibizan Podenco",-0.047429234,242,False,"English springer, English springer spaniel","Ibizan hound, Ibizan Podenco",0.3352715,0.28784227
+n04200800_14826.JPEG,"shoe shop, shoe-shop, shoe store",-0.04776758,243,False,shoji,"shoe shop, shoe-shop, shoe store",0.29800564,0.25023806
+n04525305_11118.JPEG,vending machine,-0.04777068,244,False,"wallet, billfold, notecase, pocketbook",vending machine,0.29362547,0.2458548
+n01818515_262.JPEG,macaw,-0.048131585,245,False,jacamar,macaw,0.30166268,0.2535311
+n02808304_19449.JPEG,bath towel,-0.048131853,246,False,"diaper, nappy, napkin",bath towel,0.28735137,0.23921952
+n07871810_9978.JPEG,"meat loaf, meatloaf",-0.04816538,247,False,"pickup, pickup truck","meat loaf, meatloaf",0.28756443,0.23939905
+n03534580_8403.JPEG,"hoopskirt, crinoline",-0.048380584,248,False,"clumber, clumber spaniel","hoopskirt, crinoline",0.27557158,0.227191
+n02085620_7979.JPEG,Chihuahua,-0.04838878,249,False,"patas, hussar monkey, Erythrocebus patas",Chihuahua,0.32391095,0.27552217
+n04372370_27423.JPEG,"switch, electric switch, electrical switch",-0.0484145,250,False,"microphone, mike","switch, electric switch, electrical switch",0.31849164,0.27007714
+n04505470_313.JPEG,typewriter keyboard,-0.048461795,251,False,"scale, weighing machine",typewriter keyboard,0.3103983,0.26193652
+n02111277_2246.JPEG,"Newfoundland, Newfoundland dog",-0.04864663,252,False,Blenheim spaniel,"Newfoundland, Newfoundland dog",0.32901824,0.2803716
+n01843383_2903.JPEG,toucan,-0.048730716,253,False,"siamang, Hylobates syndactylus, Symphalangus syndactylus",toucan,0.28099334,0.23226263
+n01945685_8996.JPEG,slug,-0.048785508,254,False,"amphibian, amphibious vehicle",slug,0.32317606,0.27439055
+n03942813_15787.JPEG,ping-pong ball,-0.048866898,255,False,volleyball,ping-pong ball,0.31275523,0.26388833
+n02256656_2747.JPEG,"cicada, cicala",-0.049130023,256,False,"ground beetle, carabid beetle","cicada, cicala",0.29798508,0.24885505
+n07584110_10851.JPEG,consomme,-0.049288243,257,False,ladle,consomme,0.31091237,0.26162413
+n03930630_14663.JPEG,"pickup, pickup truck",-0.04933572,258,False,"clumber, clumber spaniel","pickup, pickup truck",0.29748914,0.24815342
+n03888257_5293.JPEG,"parachute, chute",-0.049614638,259,False,swing,"parachute, chute",0.29471275,0.24509811
+n02951358_9884.JPEG,canoe,-0.05024141,260,False,"dock, dockage, docking facility",canoe,0.33038116,0.28013974
+n01955084_1665.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore",-0.0513359,261,False,"clumber, clumber spaniel","chiton, coat-of-mail shell, sea cradle, polyplacophore",0.32827654,0.27694064
+n01498041_6401.JPEG,stingray,-0.051398337,262,False,"clumber, clumber spaniel",stingray,0.327542,0.27614367
+n02793495_4736.JPEG,barn,-0.051742315,263,False,"apiary, bee house",barn,0.308062,0.25631967
+n02965783_4596.JPEG,car mirror,-0.052390337,264,False,"television, television system",car mirror,0.28204823,0.22965789
+n07880968_4566.JPEG,burrito,-0.05243875,265,False,"diaper, nappy, napkin",burrito,0.29750448,0.24506573
+n04023962_25418.JPEG,"punching bag, punch bag, punching ball, punchball",-0.05248338,266,False,"clumber, clumber spaniel","punching bag, punch bag, punching ball, punchball",0.28826386,0.23578048
+n03888257_2327.JPEG,"parachute, chute",-0.05257915,267,False,swing,"parachute, chute",0.2950275,0.24244834
+n02708093_7044.JPEG,analog clock,-0.05272706,268,False,"scale, weighing machine",analog clock,0.28544915,0.23272209
+n04141076_45626.JPEG,"sax, saxophone",-0.05300644,269,False,"patas, hussar monkey, Erythrocebus patas","sax, saxophone",0.29231703,0.23931059
+n01818515_9798.JPEG,macaw,-0.053141147,270,False,toucan,macaw,0.31424496,0.2611038
+n02408429_150.JPEG,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",-0.05330795,271,False,warthog,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",0.33307412,0.27976617
+n01945685_12720.JPEG,slug,-0.053343415,272,False,"chiton, coat-of-mail shell, sea cradle, polyplacophore",slug,0.33356938,0.28022596
+n02727426_18996.JPEG,"apiary, bee house",-0.053477585,273,False,crate,"apiary, bee house",0.28422803,0.23075044
+n02112137_14988.JPEG,"chow, chow chow",-0.053643942,274,False,collie,"chow, chow chow",0.31616604,0.2625221
+n02256656_508.JPEG,"cicada, cicala",-0.053992808,275,False,"ground beetle, carabid beetle","cicada, cicala",0.3490671,0.29507428
+n01773157_9458.JPEG,"black and gold garden spider, Argiope aurantia",-0.054154366,276,False,"black widow, Latrodectus mactans","black and gold garden spider, Argiope aurantia",0.34779698,0.2936426
+n02980441_7246.JPEG,castle,-0.054178357,277,False,"amphibian, amphibious vehicle",castle,0.28843385,0.2342555
+n03376595_214.JPEG,folding chair,-0.054359913,278,False,"tub, vat",folding chair,0.30889967,0.25453976
+n02408429_8018.JPEG,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",-0.05460906,279,False,warthog,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",0.33567035,0.2810613
+n02167151_10766.JPEG,"ground beetle, carabid beetle",-0.05467242,280,False,"black widow, Latrodectus mactans","ground beetle, carabid beetle",0.31661138,0.26193896
+n04179913_4.JPEG,sewing machine,-0.055144176,281,False,"clumber, clumber spaniel",sewing machine,0.30202,0.24687584
+n01629819_6311.JPEG,"European fire salamander, Salamandra salamandra",-0.055334628,282,False,"amphibian, amphibious vehicle","European fire salamander, Salamandra salamandra",0.34659684,0.2912622
+n02085620_17309.JPEG,Chihuahua,-0.055803806,283,False,"patas, hussar monkey, Erythrocebus patas",Chihuahua,0.32114494,0.26534113
+n02112137_11163.JPEG,"chow, chow chow",-0.056311578,284,False,"Newfoundland, Newfoundland dog","chow, chow chow",0.31799993,0.26168835
+n04398044_12061.JPEG,teapot,-0.05639866,285,False,consomme,teapot,0.31038398,0.25398532
+n01774384_4447.JPEG,"black widow, Latrodectus mactans",-0.056597084,286,False,"black and gold garden spider, Argiope aurantia","black widow, Latrodectus mactans",0.34710824,0.29051116
+n03584254_6310.JPEG,iPod,-0.056916326,287,False,"switch, electric switch, electrical switch",iPod,0.31926063,0.2623443
+n02895154_30966.JPEG,"breastplate, aegis, egis",-0.057596624,288,False,military uniform,"breastplate, aegis, egis",0.32631096,0.26871434
+n04398044_16560.JPEG,teapot,-0.057725936,289,False,consomme,teapot,0.32056338,0.26283744
+n04023962_17599.JPEG,"punching bag, punch bag, punching ball, punchball",-0.058408648,290,False,"clumber, clumber spaniel","punching bag, punch bag, punching ball, punchball",0.28397092,0.22556227
+n02980441_182.JPEG,castle,-0.058564067,291,False,"clumber, clumber spaniel",castle,0.29266125,0.23409718
+n01729977_11814.JPEG,"green snake, grass snake",-0.059318185,292,False,"king snake, kingsnake","green snake, grass snake",0.33850896,0.27919078
+n03314780_1028.JPEG,face powder,-0.05937369,293,False,"tub, vat",face powder,0.27410212,0.21472843
+n04371774_13983.JPEG,swing,-0.059601486,294,False,chain,swing,0.31070822,0.25110674
+n03534580_4591.JPEG,"hoopskirt, crinoline",-0.059758186,295,False,"clumber, clumber spaniel","hoopskirt, crinoline",0.28359622,0.22383803
+n13054560_3151.JPEG,bolete,-0.06004542,296,False,"clumber, clumber spaniel",bolete,0.31705922,0.2570138
+n02999410_3281.JPEG,chain,-0.060089648,297,False,"dock, dockage, docking facility",chain,0.3326273,0.27253765
+n01818515_8813.JPEG,macaw,-0.060137898,298,False,toucan,macaw,0.3228593,0.2627214
+n01818515_14255.JPEG,macaw,-0.060263723,299,False,toucan,macaw,0.3470235,0.28675976
+n04141975_36928.JPEG,"scale, weighing machine",-0.06032762,300,False,"wallet, billfold, notecase, pocketbook","scale, weighing machine",0.2921773,0.23184967
+n04532106_2713.JPEG,vestment,-0.060374588,301,False,"breastplate, aegis, egis",vestment,0.3026973,0.24232271
+n07714571_6070.JPEG,head cabbage,-0.06053883,302,False,"clumber, clumber spaniel",head cabbage,0.32670295,0.26616412
+n03763968_862.JPEG,military uniform,-0.06091541,303,False,vestment,military uniform,0.31603372,0.2551183
+n03216828_29361.JPEG,"dock, dockage, docking facility",-0.060940057,304,False,"container ship, containership, container vessel","dock, dockage, docking facility",0.28792286,0.2269828
+n03534580_5556.JPEG,"hoopskirt, crinoline",-0.06141928,305,False,"breastplate, aegis, egis","hoopskirt, crinoline",0.29491925,0.23349997
+n09246464_8750.JPEG,"cliff, drop, drop-off",-0.0614734,306,False,tripod,"cliff, drop, drop-off",0.31399143,0.25251803
+n03938244_26258.JPEG,pillow,-0.061709195,307,False,"studio couch, day bed",pillow,0.29059985,0.22889066
+n03314780_4253.JPEG,face powder,-0.061782718,308,False,volleyball,face powder,0.31249928,0.25071657
+n03127925_20713.JPEG,crate,-0.06204225,309,False,"organ, pipe organ",crate,0.29235703,0.23031478
+n03920288_1350.JPEG,Petri dish,-0.062182933,310,False,face powder,Petri dish,0.33527762,0.27309468
+n11939491_12973.JPEG,daisy,-0.06229365,311,False,"clumber, clumber spaniel",daisy,0.32548848,0.26319483
+n01796340_5170.JPEG,ptarmigan,-0.062295318,312,False,"clumber, clumber spaniel",ptarmigan,0.34612632,0.283831
+n04404412_2069.JPEG,"television, television system",-0.06235674,313,False,tripod,"television, television system",0.28858328,0.22622654
+n01773157_2298.JPEG,"black and gold garden spider, Argiope aurantia",-0.06267157,314,False,"black widow, Latrodectus mactans","black and gold garden spider, Argiope aurantia",0.34450886,0.28183728
+n03920288_3077.JPEG,Petri dish,-0.06354633,315,False,consomme,Petri dish,0.29364207,0.23009574
+n03208938_1484.JPEG,"disk brake, disc brake",-0.063884884,316,False,sewing machine,"disk brake, disc brake",0.33383077,0.2699459
+n04371774_2143.JPEG,swing,-0.06394401,317,False,chain,swing,0.33241975,0.26847574
+n04200800_12704.JPEG,"shoe shop, shoe-shop, shoe store",-0.064042866,318,False,"patas, hussar monkey, Erythrocebus patas","shoe shop, shoe-shop, shoe store",0.30450627,0.2404634
+n07871810_13401.JPEG,"meat loaf, meatloaf",-0.06407845,319,False,"clumber, clumber spaniel","meat loaf, meatloaf",0.28551906,0.22144061
+n02397096_7121.JPEG,warthog,-0.06448132,320,False,"patas, hussar monkey, Erythrocebus patas",warthog,0.33326665,0.26878533
+n02708093_6005.JPEG,analog clock,-0.06504533,321,False,"scale, weighing machine",analog clock,0.28513673,0.2200914
+n01955084_9872.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore",-0.06511846,322,False,slug,"chiton, coat-of-mail shell, sea cradle, polyplacophore",0.34731525,0.2821968
+n02793495_2905.JPEG,barn,-0.06517905,323,False,"apiary, bee house",barn,0.31977153,0.25459248
+n02483708_3545.JPEG,"siamang, Hylobates syndactylus, Symphalangus syndactylus",-0.06522554,324,False,marmoset,"siamang, Hylobates syndactylus, Symphalangus syndactylus",0.33962673,0.2744012
+n11939491_4465.JPEG,daisy,-0.06528869,325,False,"clumber, clumber spaniel",daisy,0.2987834,0.2334947
+n04404412_24059.JPEG,"television, television system",-0.065308586,326,False,"studio couch, day bed","television, television system",0.26920792,0.20389934
+n04540053_14977.JPEG,volleyball,-0.065320164,327,False,ping-pong ball,volleyball,0.2698207,0.20450053
+n02980441_6201.JPEG,castle,-0.06536682,328,False,"cliff, drop, drop-off",castle,0.30207703,0.2367102
+n04398044_858.JPEG,teapot,-0.06543946,329,False,consomme,teapot,0.31936526,0.2539258
+n02328150_4136.JPEG,"Angora, Angora rabbit",-0.06557527,330,False,"chow, chow chow","Angora, Angora rabbit",0.33566916,0.2700939
+n03854065_41887.JPEG,"organ, pipe organ",-0.06598303,331,False,"sax, saxophone","organ, pipe organ",0.31805387,0.25207084
+n02167151_13135.JPEG,"ground beetle, carabid beetle",-0.066209406,332,False,"clumber, clumber spaniel","ground beetle, carabid beetle",0.336227,0.2700176
+n02793495_11222.JPEG,barn,-0.06651187,333,False,"clumber, clumber spaniel",barn,0.30377284,0.23726097
+n03208938_10223.JPEG,"disk brake, disc brake",-0.06747094,334,False,go-kart,"disk brake, disc brake",0.29918292,0.23171198
+n03888257_11697.JPEG,"parachute, chute",-0.06772916,335,False,swing,"parachute, chute",0.31004754,0.24231838
+n04179913_12289.JPEG,sewing machine,-0.068107456,336,False,"clumber, clumber spaniel",sewing machine,0.33941504,0.2713076
+n03095699_8455.JPEG,"container ship, containership, container vessel",-0.06825,337,False,crate,"container ship, containership, container vessel",0.32214603,0.25389603
+n13054560_1690.JPEG,bolete,-0.06828433,338,False,slug,bolete,0.34952843,0.2812441
+n04141975_41512.JPEG,"scale, weighing machine",-0.06833032,339,False,go-kart,"scale, weighing machine",0.34539136,0.27706105
+n02895154_18312.JPEG,"breastplate, aegis, egis",-0.068410635,340,False,teapot,"breastplate, aegis, egis",0.29441425,0.22600362
+n03444034_11286.JPEG,go-kart,-0.06864971,341,False,"apiary, bee house",go-kart,0.31886122,0.2502115
+n01843065_3425.JPEG,jacamar,-0.06873968,342,False,marmoset,jacamar,0.34861678,0.2798771
+n02108422_852.JPEG,bull mastiff,-0.06885144,343,False,"patas, hussar monkey, Erythrocebus patas",bull mastiff,0.3234372,0.25458577
+n02108422_632.JPEG,bull mastiff,-0.06895879,344,False,"patas, hussar monkey, Erythrocebus patas",bull mastiff,0.32435808,0.2553993
+n03854065_2014.JPEG,"organ, pipe organ",-0.06977269,345,False,"studio couch, day bed","organ, pipe organ",0.32332805,0.25355536
+n02490219_4531.JPEG,marmoset,-0.06983796,346,False,"patas, hussar monkey, Erythrocebus patas",marmoset,0.32206064,0.2522227
+n02256656_4786.JPEG,"cicada, cicala",-0.070243776,347,False,"clumber, clumber spaniel","cicada, cicala",0.32255232,0.25230855
+n01955084_217.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore",-0.07048887,348,False,"breastplate, aegis, egis","chiton, coat-of-mail shell, sea cradle, polyplacophore",0.34477955,0.27429068
+n01843383_2109.JPEG,toucan,-0.0705294,349,False,macaw,toucan,0.34241217,0.27188277
+n01796340_4651.JPEG,ptarmigan,-0.070648134,350,False,"apiary, bee house",ptarmigan,0.31320316,0.24255502
+n03095699_23303.JPEG,"container ship, containership, container vessel",-0.07073927,351,False,"dock, dockage, docking facility","container ship, containership, container vessel",0.3124616,0.24172235
+n03095699_32513.JPEG,"container ship, containership, container vessel",-0.07092276,352,False,"dock, dockage, docking facility","container ship, containership, container vessel",0.3024393,0.23151654
+n02328150_10808.JPEG,"Angora, Angora rabbit",-0.07101673,353,False,"feather boa, boa","Angora, Angora rabbit",0.3619346,0.29091787
+n01729977_12833.JPEG,"green snake, grass snake",-0.07127255,354,False,"amphibian, amphibious vehicle","green snake, grass snake",0.34706652,0.27579397
+n04532106_2304.JPEG,vestment,-0.07145037,355,False,"breastplate, aegis, egis",vestment,0.31645912,0.24500875
+n03584254_3585.JPEG,iPod,-0.07156888,356,False,"switch, electric switch, electrical switch",iPod,0.3071664,0.23559752
+n04146614_10276.JPEG,school bus,-0.07199751,357,False,"clumber, clumber spaniel",school bus,0.31842723,0.24642973
+n02980441_21276.JPEG,castle,-0.072061166,358,False,"clumber, clumber spaniel",castle,0.26590928,0.19384812
+n02108422_357.JPEG,bull mastiff,-0.0722917,359,False,"patas, hussar monkey, Erythrocebus patas",bull mastiff,0.3345459,0.2622542
+n04525305_14570.JPEG,vending machine,-0.07268104,360,False,crate,vending machine,0.31771284,0.2450318
+n07880968_6843.JPEG,burrito,-0.07270068,361,False,wok,burrito,0.2935391,0.22083843
+n04118538_1346.JPEG,rugby ball,-0.07295483,362,False,volleyball,rugby ball,0.30913466,0.23617983
+n02895154_25424.JPEG,"breastplate, aegis, egis",-0.073112845,363,False,vestment,"breastplate, aegis, egis",0.36477602,0.29166317
+n02108422_1400.JPEG,bull mastiff,-0.07333982,364,False,"patas, hussar monkey, Erythrocebus patas",bull mastiff,0.33253306,0.25919324
+n02167151_6137.JPEG,"ground beetle, carabid beetle",-0.07334754,365,False,"black widow, Latrodectus mactans","ground beetle, carabid beetle",0.33731568,0.26396814
+n01770081_28647.JPEG,"harvestman, daddy longlegs, Phalangium opilio",-0.07385197,366,False,"cicada, cicala","harvestman, daddy longlegs, Phalangium opilio",0.33468783,0.26083586
+n02727426_3121.JPEG,"apiary, bee house",-0.07403326,367,False,crate,"apiary, bee house",0.3096674,0.23563415
+n11939491_32011.JPEG,daisy,-0.07457483,368,False,"clumber, clumber spaniel",daisy,0.32137135,0.24679652
+n01592084_8813.JPEG,chickadee,-0.074753076,369,False,"clumber, clumber spaniel",chickadee,0.33449823,0.25974515
+n07880968_4135.JPEG,burrito,-0.07495594,370,False,"clumber, clumber spaniel",burrito,0.32904154,0.2540856
+n01498041_13056.JPEG,stingray,-0.07524869,371,False,"clumber, clumber spaniel",stingray,0.31529263,0.24004394
+n04540053_1917.JPEG,volleyball,-0.07555272,372,False,shoji,volleyball,0.28668666,0.21113394
+n02895154_13805.JPEG,"breastplate, aegis, egis",-0.07573968,373,False,military uniform,"breastplate, aegis, egis",0.32046375,0.24472407
+n04146614_6692.JPEG,school bus,-0.0760971,374,False,"clumber, clumber spaniel",school bus,0.31406587,0.23796877
+n07714571_15284.JPEG,head cabbage,-0.07654253,375,False,"clumber, clumber spaniel",head cabbage,0.3222136,0.24567106
+n04532106_865.JPEG,vestment,-0.07677904,376,False,"breastplate, aegis, egis",vestment,0.33652142,0.25974238
+n04540053_1907.JPEG,volleyball,-0.07691337,377,False,shoji,volleyball,0.30357462,0.22666125
+n02483708_6976.JPEG,"siamang, Hylobates syndactylus, Symphalangus syndactylus",-0.0777483,378,False,"patas, hussar monkey, Erythrocebus patas","siamang, Hylobates syndactylus, Symphalangus syndactylus",0.32053682,0.24278852
+n04200800_16552.JPEG,"shoe shop, shoe-shop, shoe store",-0.0778822,379,False,face powder,"shoe shop, shoe-shop, shoe store",0.3308369,0.2529547
+n02708093_864.JPEG,analog clock,-0.07788412,380,False,"scale, weighing machine",analog clock,0.30715555,0.22927143
+n04548362_3029.JPEG,"wallet, billfold, notecase, pocketbook",-0.07837699,381,False,"notebook, notebook computer","wallet, billfold, notecase, pocketbook",0.321006,0.242629
+n04023962_24673.JPEG,"punching bag, punch bag, punching ball, punchball",-0.07882774,382,False,tripod,"punching bag, punch bag, punching ball, punchball",0.34691995,0.26809222
+n04525305_11734.JPEG,vending machine,-0.07903895,383,False,"clumber, clumber spaniel",vending machine,0.3251285,0.24608955
+n03208938_12941.JPEG,"disk brake, disc brake",-0.080655605,384,False,"breastplate, aegis, egis","disk brake, disc brake",0.3270213,0.2463657
+n07871810_10061.JPEG,"meat loaf, meatloaf",-0.08171338,385,False,"clumber, clumber spaniel","meat loaf, meatloaf",0.30531096,0.22359759
+n03584254_735.JPEG,iPod,-0.08224779,386,False,"scale, weighing machine",iPod,0.33348903,0.25124124
+n07754684_3528.JPEG,"jackfruit, jak, jack",-0.08249694,387,False,"pineapple, ananas","jackfruit, jak, jack",0.37183726,0.28934032
+n01629819_24909.JPEG,"European fire salamander, Salamandra salamandra",-0.08253914,388,False,"amphibian, amphibious vehicle","European fire salamander, Salamandra salamandra",0.37174565,0.2892065
+n04525305_11743.JPEG,vending machine,-0.08297971,389,False,"television, television system",vending machine,0.31986317,0.23688346
+n07871810_3291.JPEG,"meat loaf, meatloaf",-0.08363214,390,False,"diaper, nappy, napkin","meat loaf, meatloaf",0.34535992,0.26172778
+n07714571_11506.JPEG,head cabbage,-0.08438778,391,False,"clumber, clumber spaniel",head cabbage,0.33604515,0.25165737
+n04540053_3994.JPEG,volleyball,-0.08447567,392,False,"clumber, clumber spaniel",volleyball,0.30430433,0.21982867
+n01843065_5256.JPEG,jacamar,-0.08453283,393,False,toucan,jacamar,0.33584812,0.2513153
+n04179913_12125.JPEG,sewing machine,-0.08471051,394,False,"clumber, clumber spaniel",sewing machine,0.33622065,0.25151014
+n02965783_1294.JPEG,car mirror,-0.084812194,395,False,"pickup, pickup truck",car mirror,0.32662314,0.24181095
+n03854065_18804.JPEG,"organ, pipe organ",-0.08482009,396,False,vestment,"organ, pipe organ",0.34626377,0.26144367
+n11939491_9967.JPEG,daisy,-0.08501379,397,False,"clumber, clumber spaniel",daisy,0.3078201,0.22280632
+n01629819_25373.JPEG,"European fire salamander, Salamandra salamandra",-0.08538148,398,False,"amphibian, amphibious vehicle","European fire salamander, Salamandra salamandra",0.36455634,0.27917486
+n02999410_29429.JPEG,chain,-0.08548547,399,False,"disk brake, disc brake",chain,0.3267166,0.24123113
+n03208938_18597.JPEG,"disk brake, disc brake",-0.08579889,400,False,"clumber, clumber spaniel","disk brake, disc brake",0.32716557,0.24136668
+n04146614_186.JPEG,school bus,-0.08598873,401,False,"clumber, clumber spaniel",school bus,0.32478935,0.23880062
+n01629819_18071.JPEG,"European fire salamander, Salamandra salamandra",-0.08604354,402,False,"amphibian, amphibious vehicle","European fire salamander, Salamandra salamandra",0.34501827,0.25897473
+n03854065_13995.JPEG,"organ, pipe organ",-0.08609468,403,False,"studio couch, day bed","organ, pipe organ",0.32946476,0.24337009
+n01498041_4533.JPEG,stingray,-0.086107016,404,False,ladle,stingray,0.35636884,0.27026182
+n04532106_11272.JPEG,vestment,-0.08620134,405,False,"organ, pipe organ",vestment,0.33809176,0.25189042
+n02408429_3020.JPEG,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",-0.08627871,406,False,warthog,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",0.36319286,0.27691415
+n02793495_1231.JPEG,barn,-0.08674802,407,False,"dock, dockage, docking facility",barn,0.3205587,0.23381068
+n04146614_4998.JPEG,school bus,-0.08730449,408,False,car mirror,school bus,0.32768878,0.2403843
+n01753488_19540.JPEG,"horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",-0.08765653,409,False,"king snake, kingsnake","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",0.34609458,0.25843805
+n02256656_9855.JPEG,"cicada, cicala",-0.087849975,410,False,"ground beetle, carabid beetle","cicada, cicala",0.35015702,0.26230705
+n04485082_5279.JPEG,tripod,-0.08816934,411,False,"clumber, clumber spaniel",tripod,0.37553298,0.28736365
+n01843065_2804.JPEG,jacamar,-0.08834812,412,False,"clumber, clumber spaniel",jacamar,0.32164884,0.23330072
+n03218198_1617.JPEG,"dogsled, dog sled, dog sleigh",-0.08843517,413,False,"patas, hussar monkey, Erythrocebus patas","dogsled, dog sled, dog sleigh",0.32701534,0.23858017
+n03444034_5779.JPEG,go-kart,-0.08852258,414,False,"disk brake, disc brake",go-kart,0.32272822,0.23420563
+n11939491_16390.JPEG,daisy,-0.09075993,415,False,"clumber, clumber spaniel",daisy,0.34193856,0.25117862
+n02091244_2456.JPEG,"Ibizan hound, Ibizan Podenco",-0.09100756,416,False,"patas, hussar monkey, Erythrocebus patas","Ibizan hound, Ibizan Podenco",0.38369718,0.29268962
+n03218198_4728.JPEG,"dogsled, dog sled, dog sleigh",-0.091656625,417,False,"Newfoundland, Newfoundland dog","dogsled, dog sled, dog sleigh",0.32002193,0.2283653
+n01592084_4537.JPEG,chickadee,-0.09411317,418,False,shoji,chickadee,0.32766968,0.23355651
+n04540053_17746.JPEG,volleyball,-0.0945366,419,False,"clumber, clumber spaniel",volleyball,0.30181217,0.20727557
+n03759954_818.JPEG,"microphone, mike",-0.095151365,420,False,tripod,"microphone, mike",0.3176801,0.22252873
+n02965783_6912.JPEG,car mirror,-0.095166564,421,False,"pickup, pickup truck",car mirror,0.33008903,0.23492247
+n01592084_3587.JPEG,chickadee,-0.09620443,422,False,"clumber, clumber spaniel",chickadee,0.33808526,0.24188083
+n03095699_30106.JPEG,"container ship, containership, container vessel",-0.0967544,423,False,"dock, dockage, docking facility","container ship, containership, container vessel",0.32040778,0.22365338
+n07584110_3107.JPEG,consomme,-0.0967693,424,False,ladle,consomme,0.35321054,0.25644124
+n03444034_2533.JPEG,go-kart,-0.09678525,425,False,"disk brake, disc brake",go-kart,0.34256834,0.24578309
+n03584254_5688.JPEG,iPod,-0.09743497,426,False,"scale, weighing machine",iPod,0.32052195,0.22308698
+n07714571_1813.JPEG,head cabbage,-0.097877294,427,False,"clumber, clumber spaniel",head cabbage,0.3486603,0.250783
+n02490219_2918.JPEG,marmoset,-0.09877236,428,False,"patas, hussar monkey, Erythrocebus patas",marmoset,0.33969387,0.24092151
+n07714571_11295.JPEG,head cabbage,-0.10013312,429,False,"meat loaf, meatloaf",head cabbage,0.3326045,0.23247138
+n01796340_243.JPEG,ptarmigan,-0.10044539,430,False,"patas, hussar monkey, Erythrocebus patas",ptarmigan,0.3318383,0.23139292
+n02328150_17886.JPEG,"Angora, Angora rabbit",-0.10123718,431,False,"clumber, clumber spaniel","Angora, Angora rabbit",0.3883631,0.28712592
+n02108422_7263.JPEG,bull mastiff,-0.10218486,432,False,"patas, hussar monkey, Erythrocebus patas",bull mastiff,0.32711744,0.22493258
+n03325584_18716.JPEG,"feather boa, boa",-0.1060788,433,False,"hoopskirt, crinoline","feather boa, boa",0.35962635,0.25354755
+n03218198_22725.JPEG,"dogsled, dog sled, dog sleigh",-0.10801798,434,False,"patas, hussar monkey, Erythrocebus patas","dogsled, dog sled, dog sleigh",0.33116093,0.22314295
+n07754684_8815.JPEG,"jackfruit, jak, jack",-0.10840449,435,False,bolete,"jackfruit, jak, jack",0.38641554,0.27801105
+n07871810_6765.JPEG,"meat loaf, meatloaf",-0.11041494,436,False,"clumber, clumber spaniel","meat loaf, meatloaf",0.35126543,0.2408505
+n01843065_2313.JPEG,jacamar,-0.11041689,437,False,chickadee,jacamar,0.3530231,0.24260622
+n02727426_15810.JPEG,"apiary, bee house",-0.112002075,438,False,crate,"apiary, bee house",0.3381111,0.22610903
+n03218198_17447.JPEG,"dogsled, dog sled, dog sleigh",-0.11278227,439,False,"Newfoundland, Newfoundland dog","dogsled, dog sled, dog sleigh",0.34985068,0.23706841
+n01843065_5830.JPEG,jacamar,-0.113839984,440,False,toucan,jacamar,0.3729263,0.2590863
+n01796340_9314.JPEG,ptarmigan,-0.1181905,441,False,"clumber, clumber spaniel",ptarmigan,0.3611935,0.24300301

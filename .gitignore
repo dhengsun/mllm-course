@@ -1,0 +1,23 @@
+# AI workspace rules (local only)
+AGENTS.md
+agent.md
+
+# Datasets (local only)
+data/
+
+# Logs
+logs/
+*.log
+
+# Virtual environments & caches
+.venv/
+venv/
+cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor junk
+.DS_Store
+.vscode/
+.idea/
