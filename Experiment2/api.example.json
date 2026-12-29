@@ -1,0 +1,9 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "text_model": "your-local-model",
+  "vision_model": "",
+  "key_env": "",
+  "allow_cloud": false,
+  "timeout": 45,
+  "max_tokens": 1200
+}

@@ -4,6 +4,7 @@ agent.md
 
 # Datasets (local only)
 data/
+tests/
 
 # Logs
 logs/
@@ -21,3 +22,28 @@ __pycache__/
 .DS_Store
 .vscode/
 .idea/
+
+# Experiment 2 packaging artifacts
+*.egg-info/
+
+# Local papyra workspaces
+.paper/
+.pytest_cache/
+.ruff_cache/
+
+.papyra-agent/
+.papyra/
+
+# Local copies used for papyra demonstrations
+demo/
+
+# Local development
+agents.md
+log/
+build/
+dist/
+.env
+.env.*
+!.env.example
+.coverage
+htmlcov/

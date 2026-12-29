@@ -1,0 +1,81 @@
+id	split	task	query	target	page	evidence
+P01	dev	title	Masked Autoencoders Are Scalable Vision Learners	2111.06377	1	Masked Autoencoders
+P02	test	title	Attention Is All You Need	1706.03762	1	Attention Is All You Need
+P03	test	title	Deep Residual Learning for Image Recognition	1512.03385	1	Deep Residual Learning
+P04	test	title	Proximal Policy Optimization Algorithms	1707.06347	1	Proximal Policy Optimization
+P05	test	title	Denoising Diffusion Probabilistic Models	2006.11239	1	Denoising Diffusion
+P06	dev	method	只编码可见图像块再重建	2111.06377	1	visible subset
+P07	test	method	把图片切成固定大小的小块，当成词序列送入编码器	2010.11929	3	Model overview
+P08	test	method	通过裁剪新旧策略的概率比限制策略更新幅度	1707.06347	3	clipped
+P09	test	method	从随机噪声逐步去噪生成清晰图像	2006.11239	1	diffusion
+P10	test	method	用深层网络学习输入与期望输出之间的残差	1512.03385	1	residual
+P11	dev	topic	视觉自监督预训练	2111.06377,2304.07193,2508.10104		self-supervised
+P12	test	topic	对比学习的图文表征	2103.00020,2303.15343		image-text
+P13	test	topic	生成图像的扩散模型	2006.11239,2010.02502,2112.10752,2212.09748		diffusion
+P14	test	topic	检索文本段落辅助问答	2004.04906,2005.11401		retrieval
+P15	test	topic	机器人视觉语言动作策略	2307.15818,2406.09246,2410.24164,2605.30280		vision-language-action
+P16	dev	experiment	MAE masking ratio ablation	2111.06377	4	Masking ratio
+P17	test	experiment	Transformer BLEU WMT 2014 English German results	1706.03762	8	BLEU
+P18	test	experiment	BERT GLUE Test results	1810.04805	6	GLUE Test results
+P19	test	experiment	zero-shot CLIP competitive supervised baseline	2103.00020	8	Zero-shot CLIP
+P20	test	experiment	CIFAR10 bits per dimension NLL diffusion	2006.11239	5	CIFAR10 results
+P21	dev	mixed	ViT Transformer 图像分类	2010.11929	1	Transformers
+P22	test	mixed	BERT 双向预训练 masked language model	1810.04805	1	BERT
+P23	test	mixed	YOLO real-time 目标检测	1506.02640	1	You Only Look Once
+P24	test	mixed	OpenVLA 开源机器人策略	2406.09246	1	OpenVLA
+P25	test	mixed	RAG 知识密集任务 retrieval augmented generation	2005.11401	1	Retrieval-Augmented
+P26	dev	within	MAE reconstruction target pixels	2111.06377	4	Reconstruction target
+P27	test	within	Multi-Head Attention scaled dot product	1706.03762	4	Multi-Head Attention
+P28	test	within	Details of Vision Transformer model variants	2010.11929	5	model variants
+P29	test	within	continuous control benchmark	1707.06347	6	continuous control
+P30	test	within	Architectures for ImageNet building blocks	1512.03385	5	Architectures for ImageNet
+I01	dev	image	树下伸长脖子的长颈鹿	25		giraffe next to tree
+I02	test	image	白色花瓶里的红白花束	30		bouquet
+I03	test	image	草地上低头吃草的斑马	34		grazing zebra
+I04	test	image	撑着粉色阳伞的泳装女子	36		pink sun umbrella
+I05	test	image	鞋架上蜷缩着棕色卷毛小狗	42		dog on shoes
+I06	test	image	骑马进行障碍比赛	49		riders on grass
+I07	dev	image	riders on elephants in a dense green forest	61		forest riders
+I08	test	image	a round street clock next to a tree and parked cars	64		street clock
+I09	test	image	passenger train on several curving railway tracks	71		train
+I10	test	image	two giraffes crossing their necks under trees	72		two giraffes
+I11	test	image	a vintage motorcycle with a silver fuel tank	73		motorcycle
+I12	test	image	a white dog sleeping in a narrow street near a bicycle	74		dog on street
+F01	dev	figure	MAE masking ratio 遮挡比例实验	2111.06377	4	figure:5
+F02	test	figure	The Transformer model architecture encoder decoder	1706.03762	3	figure:1
+F03	test	figure	Vision Transformer model overview image patches	2010.11929	3	figure:1
+F04	test	figure	BERT overall pre-training and fine-tuning procedures	1810.04805	3	figure:1
+F05	dev	table	ResNet architectures for ImageNet building blocks	1512.03385	5	table:1
+F06	test	table	PPO continuous control benchmark results	1707.06347	6	table:1
+F07	test	table	CLIP comparing prior zero-shot transfer	2103.00020	7	table:1
+F08	test	table	DDPM CIFAR10 results NLL bits	2006.11239	5	table:1
+P31	dev	title	Generative Adversarial Nets	1406.2661	1	Generative Adversarial
+P32	test	title	Auto-Encoding Variational Bayes	1312.6114	1	Variational Bayes
+P33	test	title	Language Models are Few-Shot Learners	2005.14165	1	Few-Shot
+P34	test	title	Mask R-CNN	1703.06870	1	Mask R-CNN
+P35	test	title	Deep Double Q-Network 之前的 Playing Atari with Deep Reinforcement Learning	1312.5602	1	Playing Atari
+P36	dev	method	让生成器和判别器在极小极大博弈中互相学习	1406.2661	1	minimax
+P37	test	method	用重参数技巧优化变分下界	1312.6114	1	reparameterization
+P38	test	method	用集合预测和二分匹配直接检测物体	2005.12872	1	bipartite
+P39	test	method	使用文本和图片的配对作为监督来学习视觉表示	2103.00020	1	natural language
+P40	test	method	先压缩到潜空间再扩散，高分辨率图像合成	2112.10752	1	latent
+P41	dev	mixed	实例分割 region proposals mask head	1703.06870	1	instance segmentation
+P42	test	mixed	Atari 游戏 深度 Q-learning	1312.5602	1	Atari
+P43	test	mixed	Open-domain question answering 稠密段落检索	2004.04906	1	Dense Passage Retrieval
+P44	test	mixed	GPT-3 小样本学习 few shot	2005.14165	1	few-shot
+P45	test	mixed	DDIM 去噪隐式模型	2010.02502	1	implicit
+P46	dev	topic	单阶段或端到端物体检测	1506.02640,2005.12872		detection
+P47	test	topic	用强化学习玩 Atari 游戏	1312.5602,1707.06347		Atari
+P48	test	topic	大规模语言模型技术报告与少样本能力	2005.14165,2303.08774		language model
+P49	test	topic	图像合成中对抗学习和变分自编码方法	1406.2661,1312.6114		generative
+P50	test	topic	用 Transformer 处理视觉与检测任务	2010.11929,2005.12872		transformer
+I13	dev	image	一桌自助餐，有蔬菜沙拉和玉米粒	196		buffet
+I14	test	image	雪地里竖着几块彩色滑雪板	201		snowboards
+I15	test	image	浴室里橙色蜥蜴咬住牙刷	208		lizard
+I16	test	image	客厅里穿格子衬衫的男子拿着白色游戏手柄	241		controller
+I17	dev	image	a blue and white propeller plane on the tarmac	247		plane
+I18	test	image	Greenwich and Vesey street signs near tall buildings	250		street signs
+I19	test	image	white ice cream truck near a monumental arch	257		arch
+I20	test	image	a traveler standing with luggage under a concrete roof	260		luggage
+F09	test	figure	CLIP numpy pseudocode contrastive training	2103.00020	5	figure:3
+F10	test	figure	DDPM directed graphical model diffusion	2006.11239	2	figure:2

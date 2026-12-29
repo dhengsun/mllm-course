@@ -1,0 +1,82 @@
+Screen { background: $background; color: $text; }
+#body { height: 1fr; }
+#main { align: center middle; }
+#home { height: auto; width: 76; max-width: 94%; }
+#logo { text-align: center; color: $primary; text-style: bold; height: 6; margin-bottom: 1; }
+#brand { text-align: center; text-style: bold; color: $primary; margin-bottom: 1; }
+#entry { height: auto; width: 76; max-width: 94%; }
+#compose { height: 5; background: $surface; border-left: solid $primary; padding: 0 1; }
+#prompt, #prompt:focus { background: transparent; border: none; height: 3; padding: 1 0; }
+#mode { color: $primary; height: 1; }
+#hint { height: 1; color: $text; margin-top: 1; }
+#recent { width: 76; max-width: 94%; height: auto; margin-top: 1; }
+#recent_title { color: $text-muted; margin-bottom: 1; }
+.pick { height: 1; width: 1fr; text-wrap: nowrap; text-overflow: ellipsis; }
+.pick:hover, .link:hover { color: $primary; background: $surface; text-style: bold; }
+#top { height: 1; padding: 0 1; background: $surface; }
+#tabs { height: 1; width: 1fr; scrollbar-size: 0 0; }
+.session-tab, .new-link, .home-link {width:auto;height:1;color:$text-muted; padding: 0 1;}
+.session-tab.current { background: $primary 20%;color: $text;text-style:bold;}
+.session-tab:hover,.home-link:hover,.new-link:hover {color:$primary;background:$primary 12%;}
+.new-link,.home-link {color:$primary;text-style:bold;}
+#feed,#side,#menu,#options,#details { scrollbar-size: 0 0; }
+#side { width: 30; background: $surface; padding: 1 2; }
+#side_title { color: $primary; text-style: bold; }
+#side_info { margin: 1 0; }
+#feed { padding: 1 3; height: 1fr; }
+#feed:focus { border: none; }
+.work #entry { width: 100%; max-width: 100%; padding: 0 2; margin-bottom: 1; }
+#menu { width: 100%; height: auto; max-height: 9; border: none; background: $surface; padding: 0; }
+#menu > .option-list--option-highlighted { background: $primary; color: $background; }
+#menu > .option-list--option { padding: 0 1; }
+.question { background: $surface; padding: 1 2; border-left: solid #8eb4ff; margin: 1 0; }
+.meta { color: $text-muted; margin-bottom: 1; }
+.title { color: $primary; text-style: bold; }
+.excerpt { margin: 0 0 0 4; }
+.actions { height: 1; margin: 0 0 1 4; }
+.link { width: auto; margin-right: 2; color: $primary; height: 1; }
+#loader { height: 1; color: $primary; }
+Approval { align: center middle; background: $background 80%; }
+#dialog { width: 78; max-width: 95%; height: auto; max-height: 90%; background: $surface; border: tall $primary; padding: 1 2; }
+#details { height: auto; max-height: 15; margin: 1 0; }
+#choices { height: 3; align-horizontal: right; }
+Button { margin-left: 1; min-width: 10; }
+.short #top {height:1; padding:0 1;}
+.short #feed {padding:0 1;}
+.short #recent_title {margin-bottom:0;}
+.short #compose {height:4;}
+.short #menu {max-height:5;}
+#home { align-horizontal: center; }
+#logo { width: 36; text-align: left; }
+#brand { width: 100%; }
+#mode,#hint { text-wrap: nowrap; text-overflow: ellipsis; }
+Credential { align: center middle; background: $background 80%; }
+
+.question.chat { border-left: solid $primary; }
+.turn-info { margin: 1 0; color: $text-muted; }
+Commands {align:center middle; background:$background 70%;}
+#picker { background:$surface; width:68; max-width:92%; height:auto; max-height:82%; padding:1 2; }
+#picker_bar { height:1; margin-bottom:1; }
+#picker_bar .title {width:1fr;}
+#picker_exit {width:auto;color:$text-muted;}
+#query, #query:focus { border:none; padding:1; height:3; background:$background; margin:0 0 1 0; }
+#options { height:auto; border:none; background:$surface; padding:0; }
+#options > .option-list--option {padding:0 1;}
+#options > .option-list--option-highlighted {background:$primary 20%;color:$text;}
+#no_commands {color:$text-muted;}
+
+.web-link { width:76; max-width:94%; margin-top:1; height:1; color:$primary; }
+.web-link:hover { text-style:underline; }
+#options > .option-list--option-disabled { color:$text-muted; background:$surface; }
+Credential #dialog {width:68;max-width:92%;border:none;}
+#credential, #credential:focus {border:none;background:$background;padding:1;height:3;}
+
+#options:focus {border:none; background:$surface;}
+#options:focus > .option-list--option-highlighted {background:$primary 20%;color:$text;}
+#credential_actions {height:3;align-horizontal:right;margin-top:1;}
+#menu > .option-list--option { text-wrap:nowrap; text-overflow:ellipsis; }
+#feed Collapsible { padding: 0; border: none; background: transparent; margin: 0; }
+#feed CollapsibleTitle { padding: 0; color: $text-muted; }
+AnswerToggle { height: 1; margin-bottom: 1; }
+
+.result-path { color: $text-muted; margin-left: 4; height: auto; }

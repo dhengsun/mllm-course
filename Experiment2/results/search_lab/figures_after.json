@@ -1,0 +1,50 @@
+[
+  {
+    "id": "F02",
+    "auto": 1,
+    "figures": 1,
+    "typed": 1
+  },
+  {
+    "id": "F03",
+    "auto": 2,
+    "figures": 1,
+    "typed": 1
+  },
+  {
+    "id": "F04",
+    "auto": 2,
+    "figures": 1,
+    "typed": 1
+  },
+  {
+    "id": "F06",
+    "auto": 2,
+    "figures": 1,
+    "typed": 1
+  },
+  {
+    "id": "F07",
+    "auto": 2,
+    "figures": 1,
+    "typed": 1
+  },
+  {
+    "id": "F08",
+    "auto": 2,
+    "figures": 1,
+    "typed": 2
+  },
+  {
+    "id": "F09",
+    "auto": 1,
+    "figures": 1,
+    "typed": 1
+  },
+  {
+    "id": "F10",
+    "auto": 2,
+    "figures": 1,
+    "typed": 1
+  }
+]

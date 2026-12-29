@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>papyra · 检索工作台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#29213c;background:#f9f8fc;font:14px/1.55 system-ui,sans-serif}header,nav,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{background:#382467;color:white;padding:16px 24px}header b{font: bold 29px Georgia}header span{color:#d8c9f8;margin-right:auto}header input{background:#ffffff18;color:white;width:38vw;border:1px solid #ffffff38}main{display:grid;grid-template-columns:216px 39% 1fr;height:calc(100vh - 77px)}aside,section,article{overflow:auto;padding:20px;border-right:1px solid #e3ddef}section{background:white}article{background:#ece8f5}button,select,input,a{font:inherit;color:inherit;border:1px solid #d8d1e7;background:white;border-radius:7px;padding:7px 11px;cursor:pointer}a{display:inline-block;text-decoration:none}button:hover,a:hover,.active{background:#6339b5;color:white}header button{color:#49347b}h2{font:600 19px/1.36 system-ui;margin:10px 0}small,label{color:#675d80}label{display:block;margin:15px 0 4px}select{width:100%;text-overflow:ellipsis}summary{cursor:pointer;font-weight:bold;margin:12px 0}aside button{text-align:left;border:0;background:transparent;display:block;width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}nav{margin:14px 0}#cards.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px}.card{padding:14px;border:1px solid #e7e1f0;border-radius:10px;margin:10px 0;cursor:pointer;overflow-wrap:anywhere}.selected{border-color:#7146ca;background:#f5f1ff;box-shadow:inset 3px 0 #7146ca}.card b{display:block;margin:6px 0;font-size:15px}.card img{width:100%;height:156px;object-fit:contain;background:#f2eff9}.card p{margin:8px 0;padding:6px;font:14px/1.5 Georgia,serif;color:#403457}.card p:hover{background:#eee7ff}#page{width:100%;box-shadow:0 2px 14px #41267020}#scope{font-weight:600}#detail{overflow-wrap:anywhere}.muted{color:#706687;font-size:13px}#back{display:none}
+@media(max-width:900px){main{grid-template-columns:1fr;height:auto}aside{padding:8px 16px}aside select{width:45%}article{display:none}body.inspect article{display:block}body.inspect aside,body.inspect section{display:none}#back{display:block}header input{width:100%}}
+header b{letter-spacing:-1px;font:italic bold 31px Georgia}header b:before{content:'◩';font:22px system-ui;margin-right:10px;color:#e7dbff}.card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.card:hover{border-color:#9879d6}#stats{font-weight:600;color:#6339b5}#page{border-radius:5px}section>nav{position:sticky;top:-20px;background:white;padding:10px 0;z-index:1}article nav{position:sticky;top:-20px;background:#ece8f5;padding:10px 0}button:focus-visible,.card:focus-visible{outline:3px solid #926aca}header input{cursor:text}
+input,select{accent-color:#6941c6}input:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid #ab86f6;outline-offset:2px}::selection{background:#e2d4ff;color:#241544}
+</style>
+<header><b>papyra</b><span>本地文献库</span><input id="q" aria-label="当前检索" readonly><button id="scope">全部文献库</button></header>
+<main><aside><strong>筛选结果</strong><div id="filters"></div><label for="group">分组方式</label><select id="group"><option value="folder">文件夹</option><option value="tags">标签</option><option value="topic">主题</option><option value="year">年份</option><option value="author">作者</option></select><details open><summary>文件树</summary><div id="tree"></div></details></aside>
+<section><div id="stats"></div><nav><button id="list" class="active">列表</button><button id="grid">画廊</button><select id="sort" aria-label="排序" style="width:auto"><option>相关度</option><option>年份</option><option>标题</option></select></nav><div id="cards"></div></section>
+<article><button id="back">返回结果</button><div id="detail"></div><nav id="pages"></nav><img id="page" alt="原页预览"></article></main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id), make=(tag,text,parent)=>{let e=document.createElement(tag);e.textContent=text;parent.append(e);return e};
+let rows=data.results, all=false, gallery=false, active, fields={year:'年份',topic:'主题',author:'作者'};
+const title=x=>x.title||x.name, url=(x,n,thumb=false,h=-1)=>data.offline?x.thumb:'media/'+x.key+'/'+n+'/'+(thumb?320:1400)+'/'+h;
+function show(x,n,h=-1,focus=true){
+active=x;document.querySelectorAll('.card').forEach(c=>c.classList.toggle('selected',c.dataset.key===x.key));$('detail').replaceChildren();$('pages').replaceChildren();
+make('small','#'+x.rank+'   /   '+(x.preview|| (x.image_id?'图片':'PDF · 第 '+n+' 页')),$('detail'));make('h2',title(x),$('detail'));
+if(x.crop&&n===x.page&&!data.offline){
+if(h===-1)h=-2;
+let toggle=make('button',h===-2?'查看原页':'查看图表',$('pages'));
+toggle.onclick=()=>show(x,n,h===-2?0:-2);
+}
+if(x.caption)make('p',x.caption,$('detail'));
+if(x.labels){const d=make('details','',$('detail'));make('summary','图内文字 · 请对照原页核查',d);make('p',x.labels,d)}
+if(!x.image_id&&!data.offline){for(let d of [-1,1]){let b=make('button',d<0?'上一页':'下一页',$('pages'));b.disabled=n+d<1||n+d>x.pages;b.onclick=()=>show(x,n+d)}}
+let a=make('a','打开原件 ↗',$('pages'));a.href=(data.offline?x.link:'file/'+x.key)+'#page='+n;a.target='_blank';a.rel='noopener';$('page').src=url(x,n,false,h);
+if(focus&&innerWidth<=900)document.body.classList.add('inspect')
+}
+function draw(){
+let shown=rows.filter(x=>Object.keys(fields).every(k=>!$(k).value||String(x[k])===$(k).value));
+if($('sort').selectedIndex===1)shown.sort((a,b)=>(b.year||0)-(a.year||0));if($('sort').selectedIndex===2)shown.sort((a,b)=>title(a).localeCompare(title(b)));
+$('stats').textContent=new Set(shown.map(x=>x.document_id||x.image_id)).size+' 个文件 · '+shown.reduce((n,x)=>n+(x.matches||[]).length,0)+' 条证据 · '+data.elapsed_ms+' ms';
+$('tree').replaceChildren();$('cards').replaceChildren();$('cards').className=gallery?'grid':'';
+let folders=new Map();
+for(let x of shown){
+let n=x.page||x.matches?.[0]?.page||1;
+let group=$('group').value,values=group==='tags'?(x.tags?.length?x.tags:['未标注']):[x[group]||'未标注'];
+for(let key of values){
+if(!folders.has(key)){let f=make('details','',$('tree'));f.open=true;make('summary',key,f);folders.set(key,f)}
+let b=make('button','#'+x.rank+' '+x.name,folders.get(key));b.title=x.name;b.onclick=()=>show(x,n);}
+let c=make('div','',$('cards'));c.className='card';c.dataset.key=x.key;c.onclick=()=>show(x,n);
+if(gallery){let im=make('img','',c);im.loading='lazy';im.src=url(x,n,true,x.crop?-2:-1)}
+make('small','#'+x.rank+'  ·  '+[x.year,x.topic,x.preview].filter(Boolean).join('  /  '),c);
+c.tabIndex=0;c.onkeydown=e=>{if(e.key==='Enter')c.click()};make('b',title(x),c);
+if(!gallery&&x.channel_ranks)make('small',Object.entries(x.channel_ranks).map(([k,v])=>({abstract:'摘要',body:'正文',lexical:'关键词',text:'图注与正文',labels:'图内文字',vision:'页面视觉'}[k]||k)+' #'+v).join('  ·  '),c);
+if(!gallery)(x.matches||[]).forEach((m,i)=>{let p=make('p',(m.page?'p.'+m.page:'摘要')+'   '+m.text.slice(0,200),c);p.onclick=e=>{e.stopPropagation();show(x,m.page||1,i)}})
+}
+$('detail').replaceChildren();$('pages').replaceChildren();$('page').removeAttribute('src');
+if(shown.length){let x=shown.includes(active)?active:shown[0];show(x,x.page||x.matches?.[0]?.page||1,-1,false)}else make('p','没有符合条件的项目',$('cards'))
+}
+function init(){document.body.classList.remove("inspect");
+$('filters').replaceChildren();$('q').value=all?'全部文献库':data.query;
+for(let [k,name] of Object.entries(fields)){make('label',name,$('filters')).htmlFor=k;let s=make('select','',$('filters'));s.id=k;make('option','全部',s).value='';for(let v of new Set(rows.map(x=>x[k]).filter(Boolean)))make('option',v,s);s.onchange=draw}draw()}
+$('back').onclick=()=>document.body.classList.remove('inspect');$('sort').onchange=draw;$('group').onchange=draw;
+for(let id of ['list','grid'])$(id).onclick=()=>{gallery=id==='grid';$('list').classList.toggle('active',!gallery);$('grid').classList.toggle('active',gallery);draw()};
+if(data.offline){$('scope').hidden=true;make('small','离线快照 · 打开原件需要本地文件',$('filters').parentElement)}
+$('scope').onclick=()=>{all=!all;rows=all?data.library:data.results;$('scope').textContent=all?'返回检索':'全部文献库';init()};init();
+</script></html>

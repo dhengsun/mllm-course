@@ -1,0 +1,177 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>papyra · 文献库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#29213c;background:#f9f8fc;font:14px/1.6 system-ui}header,nav,.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{background:#382467;color:white;padding:16px 4%}header b{font:bold italic 31px Georgia;color:#e7dbff}header form{margin-left:auto}input,button,select{font:inherit;border:1px solid #d8d1e7;padding:7px 12px;border-radius:7px;background:white;color:inherit;max-width:100%}header form{color:#29213c}button{cursor:pointer}button:hover,button.active,.primary{background:#6941c6;color:white;border-color:#6941c6}button:disabled{opacity:.45;cursor:default}nav{padding:14px 4%;border-bottom:1px solid #e3ddef;background:white}main{margin:2% 4%}h1{font-size:23px}h2{font-size:16px}.grid{display:grid;grid-template-columns:220px 1fr;gap:20px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}article,aside{min-width:0;padding:18px;border-radius:12px;border:1px solid #e4dff0;background:white;overflow:auto}aside button{display:block;width:100%;text-align:left;margin:5px 0;border:none;overflow-wrap:anywhere}.bar{margin:14px 0}table{width:100%;border-collapse:collapse;text-align:left}td,th{border-bottom:1px solid #ece8f5;padding:12px 6px}small,th,#status{color:#706687}small{display:block;overflow-wrap:anywhere}tr:hover{background:#f5f1ff}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.8 monospace}#status{margin-left:auto}dialog{width:min(800px,94vw);border:1px solid #d8d1e7;border-radius:16px;padding:22px;color:inherit}dialog::backdrop{background:#21143877}#error{color:#ac4022;white-space:pre-wrap}button.link{text-align:left;padding:0;background:none;border:none;color:#6339b5;font-weight:600}button.link:hover{text-decoration:underline}summary{cursor:pointer}details{margin:10px 0}body.busy{cursor:progress}body.busy button{pointer-events:none}
+@media(max-width:780px){.grid,.pair{grid-template-columns:1fr}header form{margin:0}aside button{display:inline-block;width:auto}}
+input,select{accent-color:#6941c6}input:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid #ab86f6;outline-offset:2px}::selection{background:#e2d4ff;color:#241544}
+#viewer{position:fixed;inset:0;background:#f9f8fc;z-index:3}#viewer nav{padding:8px 3%;color:#53319a;font-weight:600}#viewer iframe{display:block;width:100%;border:0;flex:1}#viewer:not([hidden]){display:flex;flex-direction:column}body:has(#viewer:not([hidden])){overflow:hidden}
+</style>
+<header><b>papyra</b><span id="name"></span><form id="search">
+<input id="q" placeholder="搜索资料，留空浏览画廊" aria-label="检索内容">
+<select id="kind"><option value="auto">智能检索</option><option value="all">跨模态联合</option><option value="text">语义检索</option><option value="keyword">关键词</option><option value="vision">以文搜图</option><option value="figure">论文图表</option><option value="labels">图内文字</option></select>
+<button>检索与预览</button>
+<button type="button" id="reverse" title="用截图反查已建立索引的论文图表">截图找原文</button>
+<input type="file" hidden id="shot" accept="image/png,image/jpeg,image/webp"></form></header>
+<nav><button data-page="library">文献库</button><button data-page="organize">目录整理</button>
+<button data-page="index">索引管理</button><span id="status" role="status"></span><button id="refresh">刷新</button><button class="primary" id="scan">扫描并更新索引</button></nav>
+<main><p id="error" role="alert"></p><section id="library">
+<div class="grid"><aside><h2>逻辑目录</h2><div id="topics"></div><h2>标签</h2><div id="tags"></div></aside>
+<article><h1 id="title"></h1><div class="bar"><input id="filter" placeholder="筛选标题、路径或标签">
+<button id="edit">设置分类与标签</button><button id="auto">智能分类</button><button id="layout">整理所选文件</button></div>
+<table><thead><tr><th><input type="checkbox" id="all" aria-label="全选论文"></th><th>标题与原始路径</th><th>主分类</th><th>页数</th><th>索引块</th></tr></thead><tbody id="rows"></tbody></table></article></div></section>
+<section id="organize" hidden><h1>目录对比</h1><p>逻辑分类独立保存。只有确认应用后才会移动原件。隐藏目录、独立子库和符号链接不参与整理。</p>
+<div class="pair"><article><h2>当前物理目录</h2><pre id="physical"></pre></article><article><h2>逻辑目录</h2><pre id="logical"></pre></article></div>
+<div class="bar"><span id="scope"></span><button id="reset">使用全库</button><select id="mode"><option value="move">按分类移动</option><option value="rename">仅规范文件名</option><option value="both">移动并重命名</option></select><button class="primary" id="plan">预览变更</button></div>
+<h2>可撤销的整理批次</h2><div id="history"></div></section>
+<section id="index" hidden><h1>本地索引</h1><div class="bar"><button id="figures">建立图表索引</button></div><article><pre id="stats"></pre><pre id="report"></pre><div id="chunks"></div></article></section></main>
+<dialog id="modal"><h2 id="heading"></h2><pre id="diff"></pre><div class="bar"><button id="cancel">取消</button><button id="confirm" class="primary">确认应用到磁盘</button></div></dialog>
+<section id="viewer" hidden><nav><button id="return">← 返回工作台</button>检索与预览</nav><iframe title="检索结果与原文" id="reader"></iframe></section>
+<script>
+const $=id=>document.getElementById(id)
+let db,visible=[],selected=new Set(),filter=()=>true
+function el(parent,tag,text,fn){
+ const e=document.createElement(tag);e.textContent=text
+ if(fn)e.onclick=fn
+ parent.append(e);return e
+}
+async function api(op,params={}){
+ $('status').textContent='正在处理…';$('error').textContent='';document.body.classList.add('busy')
+ try{
+ const r=await fetch(location.pathname,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,...params})})
+ const data=await r.json();if(!r.ok)throw Error(data.error)
+ return data
+ }finally{document.body.classList.remove('busy');$('status').textContent=''}
+}
+window.onunhandledrejection=e=>{$('error').textContent=e.reason.message}
+function page(){
+ const name=['index','organize','library'].includes(location.hash.slice(1))?location.hash.slice(1):'library'
+ for(const b of document.querySelectorAll('[data-page]')){
+  const active=b.dataset.page===name;b.classList.toggle('active',active);$(b.dataset.page).hidden=!active
+ }
+ $('scope').textContent=selected.size?'已选 '+selected.size+' 篇':'全库论文'
+}
+for(const b of document.querySelectorAll('[data-page]'))b.onclick=()=>location.hash=b.dataset.page
+window.onhashchange=page
+let previousFocus
+function showPreview(){
+ const src=history.state?.preview
+ $('viewer').hidden=!src
+ for(const e of document.querySelectorAll('body > header, body > nav, body > main'))e.inert=!!src
+ if(src){
+  $('reader').contentWindow.location.replace(new URL(src, location.href).href)
+  $('return').focus({preventScroll:true})
+ }else{
+  $('reader').contentWindow.location.replace('about:blank')
+  previousFocus?.focus({preventScroll:true})
+ }
+}
+window.addEventListener('popstate',showPreview)
+$('return').onclick=()=>history.back()
+$('reverse').onclick=()=>$('shot').click()
+$('shot').onchange=async()=>{
+ const file=$('shot').files[0];$('shot').value=''
+ if(!file)return
+ if(file.size>2900000)throw Error('请使用小于 2.9 MB 的截图')
+ const image=await new Promise((resolve,reject)=>{
+  const reader=new FileReader()
+  reader.onerror=()=>reject(reader.error)
+  reader.onload=()=>resolve(reader.result.split(',')[1])
+  reader.readAsDataURL(file)
+ })
+ await preview([], '', false, image)
+}
+async function preview(ids=[],query='',similar=false,screenshot=''){
+ if(document.body.classList.contains('busy'))return
+ previousFocus=document.activeElement
+ const src=await api('preview',{ids,query,similar,screenshot,kind:$('kind').value})
+ history.pushState({preview:src},'',location.href)
+ showPreview()
+}
+if(history.state?.preview)history.replaceState(null,'',location.href)
+$('search').onsubmit=e=>{e.preventDefault();preview([],$('q').value)}
+function draw(){
+ $('rows').replaceChildren();$('all').checked=false
+ visible=db.rows.filter(x=>filter(x)&&[x.title,x.path,...x.tags].join(' ').toLowerCase().includes($('filter').value.toLowerCase()))
+ $('title').textContent='资料 · '+visible.length
+ for(const x of visible){
+  const tr=el($('rows'),'tr',''),check=el(el(tr,'td',''),'input','')
+  check.type='checkbox';check.disabled=x.image;check.checked=selected.has(x.id)
+  check.onchange=()=>{if(check.checked)selected.add(x.id);else selected.delete(x.id);page()}
+  const cell=el(tr,'td','');el(cell,'button',x.title,()=>preview([x.id])).className='link'
+  if(x.image)el(cell,'button','相似图片',()=>preview([x.id],'',true))
+  el(cell,'small',x.path+'   '+x.tags.map(t=>'#'+t).join(' '))
+  el(tr,'td',x.image?'图片':x.topic||'未分类');el(tr,'td',x.pages||'—');el(tr,'td',x.chunks)
+ }
+ if(!visible.length)el($('rows'),'tr','没有匹配资料，可扫描工作空间或调整筛选。')
+ page()
+}
+$('filter').oninput=()=>{selected.clear();draw()}
+$('all').onchange=()=>{const on=$('all').checked;selected=new Set(on?visible.filter(x=>!x.image).map(x=>x.id):[]);draw();$('all').checked=on}
+function outline(paths){
+ const seen=new Set(),lines=[]
+ for(const path of paths.sort()){
+  const parts=path.split('/');parts.forEach((part,i)=>{
+   const key=parts.slice(0,i+1).join('/')
+   if(part&&!seen.has(key)){seen.add(key);lines.push('   '.repeat(i)+(i<parts.length-1?'▾ ':'· ')+part)}
+  })
+ }
+ return lines.join('\n')||'暂无文件'
+}
+async function load(){
+ db=await api('state');selected.clear();filter=()=>true
+ $('name').textContent='/  '+db.name;$('topics').replaceChildren();$('tags').replaceChildren()
+ function group(id,name,fn){el($(id),'button',name+'  '+db.rows.filter(fn).length,()=>{filter=fn;selected.clear();draw()})}
+ group('topics','全部',()=>true);group('topics','未分类',x=>!x.image&&!x.topic);group('topics','图片',x=>x.image)
+ for(const topic of new Set(db.rows.map(x=>x.topic).filter(Boolean).sort()))group('topics',topic,x=>x.topic===topic)
+ for(const t of new Set(db.rows.flatMap(x=>x.tags)))group('tags',t,x=>x.tags.includes(t))
+ $('physical').textContent=outline(db.files)
+ const papers=db.rows.filter(x=>!x.image)
+ $('logical').textContent=outline(papers.map(x=>(x.topic||'未分类')+'/'+x.path.split('/').pop()))
+ $('stats').textContent='论文 '+papers.length+'    图片 '+(db.rows.length-papers.length)+'    索引块 '+db.rows.reduce((a,x)=>a+x.chunks,0)+'\n'+
+ '文本模型 '+(db.models.text?'就绪':'未准备')+'    图像模型 '+(db.models.vision?'就绪':'未准备')
+ $('chunks').replaceChildren()
+ for(const x of db.rows)el($('chunks'),'div',x.path+'   ·   '+x.chunks+' 块   ·   '+(x.chunks?'已索引':'待复核'))
+ $('history').replaceChildren()
+ for(const b of db.batches)el($('history'),'button','撤销 '+b.count+' 项 · '+b.batch.slice(-8),async()=>{
+ if(confirm('恢复该批次的原始路径？')){const r=await api('undo',{batch:b.batch});await load();$('status').textContent='已恢复 '+r.restored+'，失败 '+r.failed}})
+ draw()
+}
+$('refresh').onclick=load
+$('figures').onclick=async()=>{
+ const r=await api('figures')
+ $('report').textContent='新增 '+r.built+' 篇论文的图表索引，共 '+r.figures+' 个图表，新增 '+r.regions+' 个可反查区域'
+}
+$('scan').onclick=async()=>{
+ if(!confirm('扫描当前工作目录内的论文和图片并更新本地索引？原件不会移动。'))return
+ const report=await api('refresh');$('report').textContent=Object.values(report).map((r,i)=>(i?'图片':'论文')+'  新增 '+r.added+'  复用 '+r.reused+'  失败 '+r.failed+'\n'+r.errors.map(x=>x.path+' '+x.reason).join('\n')).join('\n')
+ location.hash='index';await load()
+}
+$('edit').onclick=async()=>{
+ if(!selected.size)return alert('请先勾选论文')
+ const row=db.rows.find(x=>selected.has(x.id)),topic=prompt('主目录，可使用 / 分层',row.topic)
+ if(!topic)return
+ const tags=prompt('标签以逗号分隔，取消则保留原标签',selected.size===1?row.tags.join(','):'')
+ await api('label',{ids:[...selected],topic,tags:tags?.split(/[,，]/).map(t=>t.trim()).filter(Boolean)});await load()
+}
+$('auto').onclick=async()=>{
+ const topics=prompt((selected.size?'所选':'未分类')+'论文的候选主题','CV,NLP,RL')
+ if(!topics)return
+ const rows=await api('classify',{ids:[...selected],topics})
+ if(!rows.length)return alert('没有可分类的论文')
+ if(!confirm(rows.map(x=>x.path+' → '+x.topic+(x.review?'（待复核，跳过）':'')).join('\n')+'\n仅保存逻辑分类？'))return
+ for(const x of rows)if(!x.review)await api('label',{ids:[x.id],topic:x.topic})
+ await load()
+}
+$('layout').onclick=()=>{if(!selected.size)return alert('请先勾选论文');location.hash='organize'}
+$('reset').onclick=()=>{selected.clear();draw()}
+$('cancel').onclick=()=>$('modal').close()
+$('plan').onclick=async()=>{
+ const params={ids:[...selected],mode:$('mode').value},approved=await api('plan',params)
+ $('heading').textContent='磁盘变更 · '+approved.length+' 项'
+ $('diff').textContent=approved.map(x=>(x.conflict?'[冲突] ':'')+x.src+' → '+x.dst).join('\n')||'没有需要应用的变更'
+ $('confirm').disabled=!approved.length||approved.some(x=>x.conflict)
+ $('confirm').onclick=async()=>{$('modal').close();await api('apply',{...params,approved});await load();$('status').textContent='已应用 '+approved.length+' 项'}
+ $('modal').showModal()
+}
+page();load()
+</script></html>

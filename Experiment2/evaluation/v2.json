@@ -1,0 +1,9 @@
+{
+ "library":"cache/v2-full",
+ "alternative":"cache/alternative",
+ "images":"data/coco128/images/train2017",
+ "papers":"data/course",
+ "results":"results/v2",
+ "repeats":30,
+ "topics":{"CV":"computer vision image recognition segmentation object detection","NLP":"natural language processing language modeling text retrieval","VL":"vision language multimodal image text alignment visual question answering","GEN":"generative models image synthesis diffusion normalizing flows","RL":"reinforcement learning agents policy optimization robotics control actions"}
+}

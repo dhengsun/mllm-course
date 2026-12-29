@@ -1,0 +1,8 @@
+id	query
+F03	Transformer Encoder MLP Head Linear Projection Patches
+F04	BERT CLS SEP
+F05	layer name output size 18-layer 34-layer 50-layer 101-layer 152-layer
+F06	algorithm avg normalized score No clipping penalty
+F07	aYahoo SUN Visual N-Grams ImageNet
+F08	Model FID NLL Test Train Conditional EBM
+F09	image_encoder text_encoder numpy

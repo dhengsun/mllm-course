@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "papyra": {
+      "command": "/absolute/path/to/mllm-course/Experiment2/.venv/bin/papyra",
+      "args": ["--library", "/absolute/path/to/mllm-course/Experiment2/cache/v2-full", "mcp"]
+    }
+  }
+}

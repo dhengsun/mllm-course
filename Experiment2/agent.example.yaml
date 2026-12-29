@@ -1,0 +1,18 @@
+mode: auto
+provider:
+  base_url_env: PAPER_API_BASE
+  api_key_env: PAPER_API_KEY
+  model_env: PAPER_MODEL
+  vision_model_env: PAPER_VISION_MODEL
+cloud:
+  enabled: false
+  allow_text: false
+  allow_images: false
+  allow_preferences: false
+limits:
+  requests_per_task: 8
+  context_tokens: 16000
+  tool_calls_per_task: 16
+  images_per_task: 2
+  timeout_seconds: 60
+  benchmark_cloud_budget: 0

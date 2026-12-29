@@ -1,0 +1,272 @@
+[
+  {
+    "paper": "1312.5602",
+    "object": "figure:1",
+    "page": 2,
+    "rank": 1
+  },
+  {
+    "paper": "1312.6114",
+    "object": "figure:4",
+    "page": 10,
+    "rank": 2
+  },
+  {
+    "paper": "1406.2661",
+    "object": "figure:3",
+    "page": 7,
+    "rank": 1
+  },
+  {
+    "paper": "1506.02640",
+    "object": "table:1",
+    "page": 6,
+    "rank": 1
+  },
+  {
+    "paper": "1512.03385",
+    "object": "table:14",
+    "page": 12,
+    "rank": 1
+  },
+  {
+    "paper": "1703.06870",
+    "object": "figure:2",
+    "page": 2,
+    "rank": 1
+  },
+  {
+    "paper": "1706.03762",
+    "object": "table:4",
+    "page": 10,
+    "rank": 1
+  },
+  {
+    "paper": "1707.06347",
+    "object": "figure:6",
+    "page": 11,
+    "rank": 1
+  },
+  {
+    "paper": "1801.01290",
+    "object": "figure:3",
+    "page": 8,
+    "rank": 1
+  },
+  {
+    "paper": "1803.10122",
+    "object": "figure:1",
+    "page": 1,
+    "rank": 1
+  },
+  {
+    "paper": "1810.04805",
+    "object": "table:5",
+    "page": 8,
+    "rank": 1
+  },
+  {
+    "paper": "1908.10084",
+    "object": "table:2",
+    "page": 5,
+    "rank": 1
+  },
+  {
+    "paper": "2004.04906",
+    "object": "figure:1",
+    "page": 5,
+    "rank": 1
+  },
+  {
+    "paper": "2005.11401",
+    "object": "figure:1",
+    "page": 2,
+    "rank": 1
+  },
+  {
+    "paper": "2005.12872",
+    "object": "figure:7",
+    "page": 14,
+    "rank": 1
+  },
+  {
+    "paper": "2005.14165",
+    "object": "figure:6",
+    "page": 38,
+    "rank": 2
+  },
+  {
+    "paper": "2006.11239",
+    "object": "figure:14",
+    "page": 20,
+    "rank": 1
+  },
+  {
+    "paper": "2010.02502",
+    "object": "figure:8",
+    "page": 20,
+    "rank": 1
+  },
+  {
+    "paper": "2010.11929",
+    "object": "table:6",
+    "page": 15,
+    "rank": 1
+  },
+  {
+    "paper": "2103.00020",
+    "object": "figure:22",
+    "page": 43,
+    "rank": 1
+  },
+  {
+    "paper": "2111.06377",
+    "object": "table:6",
+    "page": 8,
+    "rank": 1
+  },
+  {
+    "paper": "2112.10752",
+    "object": "table:2",
+    "page": 6,
+    "rank": 1
+  },
+  {
+    "paper": "2201.12086",
+    "object": "table:11",
+    "page": 8,
+    "rank": 1
+  },
+  {
+    "paper": "2204.14198",
+    "object": "figure:12",
+    "page": 41,
+    "rank": 1
+  },
+  {
+    "paper": "2209.03003",
+    "object": "figure:9",
+    "page": 24,
+    "rank": 2
+  },
+  {
+    "paper": "2210.02747",
+    "object": "figure:6",
+    "page": 8,
+    "rank": 1
+  },
+  {
+    "paper": "2212.09748",
+    "object": "figure:14",
+    "page": 16,
+    "rank": 1
+  },
+  {
+    "paper": "2301.12597",
+    "object": "table:4",
+    "page": 7,
+    "rank": 1
+  },
+  {
+    "paper": "2303.08774",
+    "object": "figure:10",
+    "page": 68,
+    "rank": 1
+  },
+  {
+    "paper": "2303.15343",
+    "object": "table:7",
+    "page": 14,
+    "rank": 1
+  },
+  {
+    "paper": "2304.02643",
+    "object": "table:4",
+    "page": 10,
+    "rank": 1
+  },
+  {
+    "paper": "2304.07193",
+    "object": "table:1",
+    "page": 8,
+    "rank": 1
+  },
+  {
+    "paper": "2304.08485",
+    "object": "table:5",
+    "page": 7,
+    "rank": 1
+  },
+  {
+    "paper": "2307.15818",
+    "object": "figure:4",
+    "page": 8,
+    "rank": 1
+  },
+  {
+    "paper": "2311.06242",
+    "object": "table:6",
+    "page": 11,
+    "rank": 3
+  },
+  {
+    "paper": "2406.09246",
+    "object": "table:12",
+    "page": 37,
+    "rank": 1
+  },
+  {
+    "paper": "2410.24164",
+    "object": "figure:9",
+    "page": 9,
+    "rank": 1
+  },
+  {
+    "paper": "2501.12948",
+    "object": "table:5",
+    "page": 27,
+    "rank": 1
+  },
+  {
+    "paper": "2502.14786",
+    "object": "table:4",
+    "page": 10,
+    "rank": 1
+  },
+  {
+    "paper": "2503.20314",
+    "object": "table:7",
+    "page": 30,
+    "rank": 1
+  },
+  {
+    "paper": "2505.09388",
+    "object": "table:11",
+    "page": 14,
+    "rank": 1
+  },
+  {
+    "paper": "2508.10104",
+    "object": "table:28",
+    "page": 67,
+    "rank": 3
+  },
+  {
+    "paper": "2511.21631",
+    "object": "table:9",
+    "page": 23,
+    "rank": 1
+  },
+  {
+    "paper": "2605.30280",
+    "object": "table:6",
+    "page": 19,
+    "rank": 1
+  },
+  {
+    "paper": "2606.19348",
+    "object": "figure:11",
+    "page": 43,
+    "rank": 2
+  }
+]

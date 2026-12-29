@@ -1,0 +1,26 @@
+[project]
+name = "papyra"
+version = "0.2.4"
+requires-python = ">=3.11,<3.14"
+dependencies = ["pydantic-ai-slim[openai]>=1.107.12,<2","textual>=6,<9","torch>=2.6,<2.10","transformers==4.57.3","numpy>=1.26,<3","pymupdf>=1.25,<1.28","pillow>=11,<13","sentencepiece>=0.2","requests>=2.32"]
+[project.scripts]
+papyra = "paper.cli:main"
+paper = "paper.cli:main"
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+where = ["code"]
+
+[project.optional-dependencies]
+agent = ["pyyaml>=6"]
+ui = ["prompt-toolkit>=3.0.48","rich>=13"]
+mcp = ["mcp>=1.12,<2"]
+ocr = ["rapidocr-onnxruntime>=1.4.4,<2"]
+evaluation = ["pytest","playwright","imageio-ffmpeg","psutil","rapidfuzz"]
+
+[tool.setuptools.package-data]
+paper = ["templates/*.md","*.html","*.tcss"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

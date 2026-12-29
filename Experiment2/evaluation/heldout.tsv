@@ -1,0 +1,13 @@
+id	split	task	query	target	page	evidence
+H01	new	query	用孪生网络构建句子向量的 BERT 改进	1908.10084		Sentence-BERT
+H02	new	query	少样本视觉语言模型，名字是一种鸟	2204.14198		Flamingo
+H03	new	query	如何用矫正流沿直线轨迹生成和迁移数据	2209.03003		Rectified Flow
+H04	new	query	用于生成建模的流匹配算法	2210.02747		Flow Matching
+H05	new	query	保持图像编码器和大语言模型冻结，如何桥接两个模态	2301.12597		BLIP-2
+H06	new	query	通过视觉指令微调构建多模态助手	2304.08485		Visual Instruction Tuning
+H07	new	query	通过强化学习激发大语言模型推理能力的工作	2501.12948		DeepSeek-R1
+H08	new	query	多语言视觉语言编码器，同时增强定位和语义理解	2502.14786		SigLIP 2
+H09	new	query	开放的大规模视频生成模型 Wan	2503.20314		Wan
+H10	new	query	基于概念提示的通用分割模型	2511.16719		SAM 3
+H11	new	query	视频自监督学习中提取稠密特征	2603.14482		V-JEPA 2.1
+H12	new	query	面向百万词元上下文的高效 DeepSeek 模型	2606.19348		DeepSeek-V4
